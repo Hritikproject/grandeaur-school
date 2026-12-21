@@ -159,7 +159,6 @@ export function AboutUsPage({ onNavigate }) {
               />
             </div>
 
-            <div className="gs-bottom-swoosh" />
           </div>
 
         </div>
@@ -304,10 +303,6 @@ export function AboutUsPage({ onNavigate }) {
                   <h4 className="text-lg font-bold text-[#06432f] mb-2">{m.title}</h4>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{m.desc}</p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between text-xs font-bold text-[#06432f]">
-                  <span>Milestone {idx + 1}</span>
-                  <span className="w-2 h-2 rounded-full bg-[#990000]" />
-                </div>
               </div>
             ))}
           </div>
@@ -433,21 +428,21 @@ export function AboutUsPage({ onNavigate }) {
 
         .gs-journey-quote {
           position: relative;
-          margin-top: 48px;
-          padding: 17px 25px;
+          margin-top: 32px;
+          padding: 12px 18px;
           background: #F9EFE5;
-          border-radius: 0 18px 18px 0;
-          border-left: 7px solid #A30F32;
-          max-width: 760px;
+          border-radius: 0 14px 14px 0;
+          border-left: 5px solid #A30F32;
+          max-width: 680px;
         }
 
         .gs-journey-quote p {
           font-family: 'Playfair Display', serif;
           color: #124B30;
-          font-size: 21px;
+          font-size: 16px;
           font-weight: 600;
           font-style: italic;
-          line-height: 1.55;
+          line-height: 1.45;
           margin: 0;
         }
 
@@ -465,7 +460,6 @@ export function AboutUsPage({ onNavigate }) {
           height: 620px;
           right: 0;
           top: 0;
-          border: 3px solid #D9AF4A;
           border-radius: 50% 50% 3% 3% / 40% 40% 3% 3%;
           overflow: hidden;
           background: #E9E0CE;
@@ -499,30 +493,6 @@ export function AboutUsPage({ onNavigate }) {
           height: 100%;
           object-fit: cover;
           display: block;
-        }
-
-        .gs-bottom-swoosh {
-          position: absolute;
-          z-index: 2;
-          right: 0;
-          bottom: -3px;
-          width: 82%;
-          height: 80px;
-          border-bottom: 9px solid #A30F32;
-          border-radius: 0 0 50% 12%;
-          transform: rotate(-3deg);
-          pointer-events: none;
-        }
-
-        .gs-bottom-swoosh::after {
-          content: "";
-          position: absolute;
-          right: 0;
-          bottom: 8px;
-          width: 100%;
-          height: 5px;
-          background: #124B30;
-          border-radius: 50%;
         }
 
         /* "Our Beginning" Sticky-Image Section Styles */

@@ -20,7 +20,7 @@ export function FounderMessagePage({ onNavigate }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: Founder Photo Card */}
           <div className="lg:col-span-5 sticky top-32">
-            <div className="relative rounded-3xl overflow-hidden border-2 border-[#D9A323] shadow-2xl bg-white p-3">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-white p-3">
               <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-slate-100">
                 <img
                   src={campusImg}
@@ -61,7 +61,7 @@ export function FounderMessagePage({ onNavigate }) {
                 </p>
               </div>
 
-              <div className="mt-8 pt-8 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+              <div className="mt-8 pt-8 border-t border-slate-100 flex flex-row items-center justify-between gap-6">
                 <div>
                   <h4 className="font-serif font-bold text-xl text-[#073F2E]">Dr. R. K. Sharma</h4>
                   <p className="text-sm text-slate-500">Founder & Chairman</p>

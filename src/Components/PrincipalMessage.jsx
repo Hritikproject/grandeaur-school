@@ -11,7 +11,7 @@ export default function PrincipalMessage() {
           <div className="md:col-span-5 flex justify-center">
             <div className="relative w-full max-w-[420px]">
               <div className="absolute inset-0 bg-[#D9A323]/20 rounded-[22px] transform rotate-2 scale-[1.02] pointer-events-none" />
-              <div className="relative rounded-[20px] overflow-hidden border-2 border-[#D9A323] shadow-2xl bg-[#f8f1e7]">
+              <div className="relative rounded-[20px] overflow-hidden shadow-2xl bg-[#f8f1e7]">
                 <img
                   src={principalImg}
                   alt="Mrs. Anjali Sharma - Principal, Grandeaur School"

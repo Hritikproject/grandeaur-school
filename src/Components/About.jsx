@@ -69,11 +69,11 @@ export function About() {
         {/* Main Content Grid: Image & Story */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-[2.55rem] overflow-hidden shadow-2xl border-2 border-[#d4b65d]/50 bg-slate-100">
+            <div className="relative rounded-[2.55rem] overflow-hidden shadow-2xl bg-slate-100">
               <img
                 src={campusMain}
                 alt="Grandeaur School campus overview"
-                className="w-full h-[450px] object-cover hover:scale-105 transition-transform duration-700"
+                className="w-full h-[450px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-8">
                 <span className="text-white text-sm font-bold tracking-wide">
