@@ -383,7 +383,8 @@ p, span.desc, .intro-description, .campus-subtitle {
   .difference-actions { justify-content: center; }
   .section-eyebrow { gap: 10px; font-size: 10px; letter-spacing: 2px; margin-bottom: 22px; }
   .section-eyebrow span { width: 25px; }
-  .difference-heading { font-size: clamp(29px, 8vw, 42px); letter-spacing: -0.8px; }
+  .difference-heading { font-size: clamp(22px, 5.2vw, 32px); letter-spacing: -0.5px; line-height: 1.25; width: 100%; max-width: 100%; }
+  .heading-line { display: inline; }
   .difference-description { font-size: 15px; line-height: 1.7; }
   .difference-actions { gap: 18px; }
   .hero-button { min-height: 48px; font-size: 13px; }
