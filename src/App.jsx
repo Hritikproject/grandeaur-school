@@ -232,10 +232,6 @@ function DifferenceSection({ onNavigateToAbout }) {
               >
                 Know More About Us <ArrowUpRight size={18} />
               </button>
-              <a href="#story" className="hero-button story-button">
-                <span className="play-icon"><Play size={12} fill="currentColor" /></span>
-                Watch Our Story
-              </a>
             </div>
           </div>
 
@@ -269,7 +265,6 @@ function DifferenceSection({ onNavigateToAbout }) {
       </div>
 
       <SchoolIllustration />
-      <div className="bottom-wave" />
     </section>
   );
 }
