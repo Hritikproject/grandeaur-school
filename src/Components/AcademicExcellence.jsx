@@ -482,20 +482,21 @@ export default function AcademicExcellence() {
         }
 
         .trophy-area {
-          border-radius: 25px;
+          border-radius: 28px;
           overflow: hidden;
           background: transparent;
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: none;
+          box-shadow: 0 10px 30px rgba(6, 75, 53, 0.08);
         }
 
         .trophy-real-img {
           width: 100%;
           height: 100%;
-          object-fit: cover;
+          object-fit: contain;
           display: block;
+          mix-blend-mode: multiply;
         }
 
         /* RECENT ACHIEVEMENTS PANEL WITH GREEN BANNER */
