@@ -152,8 +152,8 @@ export default function WhyChooseUs() {
                     key={item.title}
                     className="why-card relative bg-white/90 border border-[#f2e6dc] rounded-2xl p-3.5 sm:p-6 shadow-sm flex flex-col items-center text-center"
                   >
-                    <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-xl bg-[#A50020]/8 flex items-center justify-center text-[#A50020] mb-2 sm:mb-4">
-                      <IconComponent size={22} className="sm:w-[26px] sm:h-[26px]" strokeWidth={1.8} />
+                    <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-xl bg-[#A50020]/8 flex items-center justify-center text-[#A50020] mb-2 sm:mb-4 mx-auto">
+                      <IconComponent size={22} className="sm:w-[26px] sm:h-[26px] m-auto" strokeWidth={1.8} />
                     </div>
 
                     <h3 className="text-[13px] sm:text-[18px] font-serif font-bold text-[#064B38] mb-1 sm:mb-2 leading-snug">
