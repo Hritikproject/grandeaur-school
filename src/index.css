@@ -264,6 +264,11 @@ p, span.desc, .intro-description, .campus-subtitle {
   box-shadow: 0 12px 30px rgba(126, 0, 15, 0.12);
 }
 
+.stats-bar svg, .stats-bar .stat-icon {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
 .stat-item {
   display: flex;
   justify-content: center;
