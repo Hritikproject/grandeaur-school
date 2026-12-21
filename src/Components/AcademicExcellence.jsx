@@ -648,7 +648,7 @@ export default function AcademicExcellence() {
 
         @media (max-width: 480px) {
           .recent-grid {
-            grid-template-columns: 1fr;
+            grid-template-columns: repeat(2, 1fr);
           }
         }
 
