@@ -214,10 +214,8 @@ function DifferenceSection({ onNavigateToAbout }) {
             </div>
 
             <h2 className="difference-heading">
-              <span className="heading-line">{renderWords('A Holistic Education')}</span>
-              <span className="heading-line">{renderWords('That Builds')}</span>
-              <span className="heading-line">{renderWords('Confident Learners,')}</span>
-              <span className="heading-line">{renderWords('Kind Leaders &', true)}</span>
+              <span className="heading-line">{renderWords('A Holistic Education That Builds')}</span>
+              <span className="heading-line">{renderWords('Confident Learners, Kind Leaders &')}</span>
               <span className="heading-line">{renderWords('Responsible Citizens.', true)}</span>
             </h2>
 
