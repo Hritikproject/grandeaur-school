@@ -67,6 +67,7 @@
 .sec-faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .sec-faculty-card{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid #eee6da;border-radius:32px;background:#fffaf4}
 .sec-avatar{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;font-size:12px}
+.sec-faculty-card > div:not(.sec-avatar){display:flex;flex-direction:column;overflow:hidden}
 .sec-avatar.sage{background:#6c8c73}
 .sec-avatar.rose{background:#bd6e70}
 .sec-avatar.gold{background:#c79a45}
@@ -124,7 +125,7 @@
   .sec-activity-grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .sec-activity-card img{height:105px}
   .sec-activity-card strong{font-size:11px}
-  .sec-faculty-grid{grid-template-columns:1fr;gap:9px}
+  .sec-faculty-grid{grid-template-columns:repeat(2,1fr);gap:9px}
   .sec-faculty-card{padding:7px 10px}
   .sec-avatar{width:43px;height:43px;flex-basis:43px}
   .sec-faq{grid-template-columns:1fr;gap:8px}

@@ -156,15 +156,18 @@ export function HeroGallery() {
 
         @media (max-width: 768px) {
           .photo-gallery-marquee {
-            height: 180px;
+            height: 160px;
+          }
+          .photo-marquee-track {
+            gap: 8px;
           }
           .photo-card {
-            width: 160px;
-            flex: 0 0 160px;
+            width: 78px;
+            flex: 0 0 78px;
           }
           .photo-marquee-track .photo-card:nth-child(n) {
-            height: 150px;
-            border-radius: 20px 20px 0 0;
+            height: 130px;
+            border-radius: 14px 14px 0 0;
           }
         }
       `}</style>

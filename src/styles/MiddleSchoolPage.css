@@ -67,6 +67,7 @@
 .mid-faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .mid-faculty-card{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid #eee6da;border-radius:32px;background:#fffaf4}
 .mid-avatar{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;font-size:12px}
+.mid-faculty-card > div:not(.mid-avatar){display:flex;flex-direction:column;overflow:hidden}
 .mid-avatar.sage{background:#6c8c73}
 .mid-avatar.rose{background:#bd6e70}
 .mid-avatar.gold{background:#c79a45}
@@ -124,7 +125,7 @@
   .mid-activity-grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .mid-activity-card img{height:105px}
   .mid-activity-card strong{font-size:11px}
-  .mid-faculty-grid{grid-template-columns:1fr;gap:9px}
+  .mid-faculty-grid{grid-template-columns:repeat(2,1fr);gap:9px}
   .mid-faculty-card{padding:7px 10px}
   .mid-avatar{width:43px;height:43px;flex-basis:43px}
   .mid-faq{grid-template-columns:1fr;gap:8px}
