@@ -143,28 +143,26 @@ export default function WhyChooseUs() {
               </p>
             </div>
 
-            {/* 3 Columns × 2 Rows Feature Cards Grid */}
-            <div className="why-grid grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* 2 Columns on mobile, 3 Columns on desktop Feature Cards Grid */}
+            <div className="why-grid grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
               {features.map((item, index) => {
                 const IconComponent = item.icon;
                 return (
                   <div
                     key={item.title}
-                    className="why-card group relative bg-white/90 border border-[#f2e6dc] rounded-[22px] p-6 shadow-[0_8px_25px_rgba(6,75,56,0.04)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#D9A329] hover:shadow-[0_14px_35px_rgba(217,163,41,0.12)] flex flex-col items-center text-center"
+                    className="why-card relative bg-white/90 border border-[#f2e6dc] rounded-2xl p-3.5 sm:p-6 shadow-sm flex flex-col items-center text-center"
                   >
-                    <div className="w-14 h-14 rounded-2xl bg-[#A50020]/8 flex items-center justify-center text-[#A50020] mb-4 transition-transform duration-300 group-hover:scale-110 group-hover:bg-[#A50020] group-hover:text-white">
-                      <IconComponent size={26} strokeWidth={1.8} />
+                    <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-xl bg-[#A50020]/8 flex items-center justify-center text-[#A50020] mb-2 sm:mb-4">
+                      <IconComponent size={22} className="sm:w-[26px] sm:h-[26px]" strokeWidth={1.8} />
                     </div>
 
-                    <h3 className="text-[18px] font-serif font-bold text-[#064B38] mb-2 leading-snug">
+                    <h3 className="text-[13px] sm:text-[18px] font-serif font-bold text-[#064B38] mb-1 sm:mb-2 leading-snug">
                       {item.title}
                     </h3>
 
-                    <p className="text-[#524B47] text-[13.5px] leading-relaxed">
+                    <p className="text-[#524B47] text-[11px] sm:text-[13.5px] leading-relaxed">
                       {item.description}
                     </p>
-
-                    <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-[3px] bg-[#D9A329] rounded-full transition-all duration-300 group-hover:w-16" />
                   </div>
                 );
               })}
