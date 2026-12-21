@@ -55,10 +55,6 @@ export function Hero({ onExplore, onContact }) {
 
   return (
     <section ref={heroTextRef} className="relative pt-36 pb-6 overflow-hidden bg-[#fbf8f5]">
-      {/* Background Decorative Circular Outlines */}
-      <div className="absolute top-10 left-10 w-60 h-60 rounded-full border border-[#990000]/10 pointer-events-none" />
-      <div className="absolute top-20 right-10 w-80 h-80 rounded-full border border-[#990000]/10 pointer-events-none" />
-
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
 
         {/* Main Heading with Straight, Consistent Rotating Text */}

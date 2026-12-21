@@ -312,8 +312,6 @@ export default function App() {
     rafId = requestAnimationFrame(raf);
 
     const ctx = gsap.context(() => {
-      gsap.to('.orbit-left', { rotation: 360, duration: 32, repeat: -1, ease: 'none', transformOrigin: '50% 50%' });
-      gsap.to('.orbit-right', { rotation: -360, duration: 38, repeat: -1, ease: 'none', transformOrigin: '50% 50%' });
     }, root);
 
     return () => { delete window.lenis; ctx.revert(); cancelAnimationFrame(rafId); lenis.destroy(); };
