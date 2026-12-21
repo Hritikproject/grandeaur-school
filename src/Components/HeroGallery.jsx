@@ -80,8 +80,8 @@ export function HeroGallery() {
           flex: 0 0 250px;
           overflow: hidden;
           isolation: isolate;
-          box-shadow: 0 6px 20px rgba(53, 31, 22, 0.08);
-          background: #e8dfd4;
+          box-shadow: none;
+          background: transparent;
         }
 
         .photo-marquee-track .photo-card:nth-child(4n+1) {
