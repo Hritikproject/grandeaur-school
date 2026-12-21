@@ -390,7 +390,8 @@ p, span.desc, .intro-description, .campus-subtitle {
   .hero-button { min-height: 48px; font-size: 13px; }
   .primary-button { padding: 0 19px; }
   .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .feature-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: unset; padding: 14px 12px; border-radius: 16px; }
+  .feature-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; min-height: unset; padding: 14px 12px; border-radius: 16px; }
+  .feature-information { text-align: center; }
   .feature-icon { width: 40px; height: 40px; border-radius: 10px; }
   .feature-icon svg { width: 22px; height: 22px; }
   .feature-information h3 { font-size: 13px; margin: 0 0 3px; }
