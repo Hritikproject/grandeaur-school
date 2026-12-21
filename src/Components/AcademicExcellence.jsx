@@ -227,7 +227,7 @@ export default function AcademicExcellence() {
 
       <style>{`
         .achievements-section {
-          padding: 85px 24px;
+          padding: 55px 24px;
           background: #fffaf2;
           overflow: hidden;
           position: relative;

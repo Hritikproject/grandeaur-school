@@ -53,7 +53,7 @@ const cardVariants = {
 
 export default function AcademicJourney() {
   return (
-    <section className="py-20 px-6 sm:px-8 bg-[#FFF9F2] relative overflow-hidden" id="academics">
+    <section className="py-12 sm:py-16 px-6 sm:px-8 bg-[#FFF9F2] relative overflow-hidden" id="academics">
       <div className="max-w-[1240px] mx-auto relative z-10">
 
         {/* Section Header */}

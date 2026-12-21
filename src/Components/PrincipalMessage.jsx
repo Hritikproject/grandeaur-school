@@ -3,7 +3,7 @@ import principalImg from '../assets/principal.webp';
 
 export default function PrincipalMessage() {
   return (
-    <section className="py-20 px-6 sm:px-8 bg-[#FFFAF4] relative overflow-hidden" id="principal-message">
+    <section className="py-12 sm:py-16 px-6 sm:px-8 bg-[#FFFAF4] relative overflow-hidden" id="principal-message">
       <div className="max-w-[1240px] mx-auto relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
 
@@ -24,10 +24,10 @@ export default function PrincipalMessage() {
           {/* Right Column: Content */}
           <div className="md:col-span-7 flex flex-col">
             {/* Eyebrow */}
-            <div className="flex items-center gap-4 mb-3 text-[13px] sm:text-[14px] font-extrabold tracking-[4px] text-[#A20D25]">
-              <span className="w-10 sm:w-16 h-[2px] bg-[#A20D25]" />
-              FROM THE PRINCIPAL'S DESK
-              <span className="w-10 sm:w-16 h-[2px] bg-[#A20D25]" />
+            <div className="flex items-center gap-3 sm:gap-4 mb-3 text-[11px] sm:text-[14px] font-extrabold tracking-[2px] sm:tracking-[4px] text-[#A20D25] whitespace-nowrap overflow-x-auto py-1">
+              <span className="w-8 sm:w-16 h-[2px] bg-[#A20D25] flex-shrink-0" />
+              <span>FROM THE PRINCIPAL'S DESK</span>
+              <span className="w-8 sm:w-16 h-[2px] bg-[#A20D25] flex-shrink-0" />
             </div>
 
             {/* Main Heading */}

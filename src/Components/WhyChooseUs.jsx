@@ -113,7 +113,7 @@ export default function WhyChooseUs() {
   return (
     <section
       ref={sectionRef}
-      className="py-20 px-6 sm:px-8 bg-[#FFF9F1] relative overflow-hidden"
+      className="py-12 sm:py-16 px-6 sm:px-8 bg-[#FFF9F1] relative overflow-hidden"
       id="why-choose-us"
     >
       {/* Background Decorative Elements */}
@@ -127,10 +127,10 @@ export default function WhyChooseUs() {
 
             {/* Header */}
             <div className="why-header mb-10">
-              <div className="inline-flex items-center gap-4 mb-4 text-[13px] font-extrabold tracking-[4px] text-[#A50020]">
-                <span className="w-12 h-[2px] bg-[#A50020]" />
-                WHY CHOOSE GRANDEUR SCHOOL
-                <span className="w-12 h-[2px] bg-[#A50020]" />
+              <div className="inline-flex items-center gap-2 sm:gap-4 mb-4 text-[11px] sm:text-[13px] font-extrabold tracking-[2px] sm:tracking-[4px] text-[#A50020] whitespace-nowrap overflow-x-auto py-1 max-w-full">
+                <span className="w-8 sm:w-12 h-[2px] bg-[#A50020] flex-shrink-0" />
+                <span>WHY CHOOSE GRANDEUR SCHOOL</span>
+                <span className="w-8 sm:w-12 h-[2px] bg-[#A50020] flex-shrink-0" />
               </div>
 
               <h2 className="text-[36px] sm:text-[46px] font-serif font-bold tracking-tight leading-[1.15] mb-5">
