@@ -1,0 +1,348 @@
+.cal-page {
+  background: #FCF8F1;
+  color: #242424;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  padding: 115px 0 60px;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.cal-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 32px;
+  width: 100%;
+}
+
+.cal-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 28px;
+}
+
+.cal-breadcrumb b {
+  color: #999;
+  font-weight: 400;
+}
+
+.cal-breadcrumb strong {
+  color: #242424;
+  font-weight: 600;
+}
+
+.cal-breadcrumb button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cal-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 50px;
+  width: 100%;
+  padding-top: 12px;
+}
+
+.cal-hero-copy {
+  text-align: left;
+}
+
+.cal-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #A51627;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.cal-kicker span {
+  width: 28px;
+  height: 2px;
+  background: #A51627;
+}
+
+.cal-hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #064B2D;
+  margin: 0 0 12px 0;
+}
+
+.cal-hero h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 600;
+  color: #A51627;
+  margin: 0 0 16px 0;
+}
+
+.cal-hero p {
+  font-size: 17.5px;
+  line-height: 1.65;
+  color: #4a4540;
+  margin: 0 0 28px 0;
+}
+
+.cal-hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cal-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(110deg, #A51627, #8e1221);
+  color: #FFFFFF;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  box-shadow: 0 8px 22px rgba(165, 22, 39, 0.2);
+  transition: transform 0.25s, box-shadow 0.25s;
+  cursor: pointer;
+}
+
+.cal-download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(165, 22, 39, 0.28);
+}
+
+.cal-hero-image {
+  width: 100%;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.cal-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cal-overview-panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #F8F0E2;
+  border: 1px solid #E5D9C5;
+  border-radius: 16px;
+  padding: 24px 20px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 16px rgba(6, 75, 45, 0.04);
+  width: 100%;
+}
+
+.cal-overview-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 12px;
+  border-right: 1px solid #E5D9C5;
+}
+
+.cal-overview-item:last-child {
+  border-right: none;
+}
+
+.cal-overview-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #666666;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.cal-overview-value {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #064B2D;
+}
+
+.cal-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  margin-bottom: 48px;
+  width: 100%;
+}
+
+.cal-section {
+  margin-bottom: 48px;
+  width: 100%;
+}
+
+.cal-section-title-wrap {
+  margin-bottom: 20px;
+}
+
+.cal-section-title-wrap h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #064B2D;
+  margin: 0 0 6px 0;
+}
+
+.cal-underline {
+  width: 36px;
+  height: 2.5px;
+  background: #A51627;
+  border-radius: 2px;
+}
+
+.cal-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #DDD7CC;
+  border-radius: 14px;
+  background: #FFFDF9;
+  box-shadow: 0 4px 18px rgba(6, 77, 45, 0.03);
+}
+
+.cal-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14.5px;
+}
+
+.cal-table th {
+  background: #064B2D;
+  color: #FFFFFF;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 16px 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cal-table th:last-child {
+  border-right: none;
+}
+
+.cal-table th:first-child {
+  border-top-left-radius: 13px;
+}
+
+.cal-table th:last-child {
+  border-top-right-radius: 13px;
+}
+
+.cal-table td {
+  padding: 16px 20px;
+  color: #242424;
+  border-bottom: 1px solid #DDD7CC;
+  border-right: 1px solid #DDD7CC;
+  line-height: 1.55;
+  vertical-align: middle;
+}
+
+.cal-table td:last-child {
+  border-right: none;
+}
+
+.cal-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cal-table tbody tr:hover {
+  background: rgba(6, 75, 45, 0.015);
+}
+
+.cal-total-row {
+  background: #F8F1E5 !important;
+  font-weight: 700;
+}
+
+.cal-note-box {
+  background: #FFFDF9;
+  border: 1px solid #DDD7CC;
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-top: 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  width: 100%;
+}
+
+.cal-note-box p {
+  margin: 0;
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.5;
+}
+
+@media (max-width: 1100px) {
+  .cal-container {
+    padding: 0 16px;
+  }
+  .cal-hero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .cal-hero-image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cal-page {
+    padding: 24px 0 30px;
+  }
+  .cal-container {
+    padding: 0 6px;
+  }
+  .cal-overview-panel {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 0;
+    padding: 16px 8px;
+    border-radius: 10px;
+  }
+  .cal-overview-item:nth-child(2) {
+    border-right: none;
+  }
+  .cal-overview-item:nth-child(1), .cal-overview-item:nth-child(2) {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E5D9C5;
+  }
+  .cal-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .cal-hero h1 {
+    font-size: 32px;
+  }
+  .cal-hero h2 {
+    font-size: 18px;
+  }
+  .cal-table th {
+    font-size: 14px;
+    padding: 12px;
+  }
+  .cal-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+}

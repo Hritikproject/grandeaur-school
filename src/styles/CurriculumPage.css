@@ -1,0 +1,253 @@
+.cp-page {
+  background: #FCF8F1;
+  color: #242424;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  padding: 115px 0 60px;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.cp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 48px;
+}
+
+.cp-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 24px;
+}
+
+.cp-breadcrumb b {
+  color: #999;
+  font-weight: 400;
+}
+
+.cp-breadcrumb strong {
+  color: #242424;
+  font-weight: 600;
+}
+
+.cp-breadcrumb button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cp-header {
+  margin-bottom: 44px;
+}
+
+.cp-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #A51627;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.cp-kicker span {
+  width: 28px;
+  height: 2px;
+  background: #A51627;
+}
+
+.cp-header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(42px, 4.5vw, 56px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #064D2D;
+  margin: 0 0 12px 0;
+}
+
+.cp-header h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 600;
+  color: #A51627;
+  margin: 0 0 16px 0;
+}
+
+.cp-header p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #555555;
+  max-width: 750px;
+  margin: 0;
+}
+
+.cp-section {
+  margin-bottom: 48px;
+}
+
+.cp-section-title-wrap {
+  margin-bottom: 18px;
+}
+
+.cp-section-title-wrap h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #064D2D;
+  margin: 0 0 8px 0;
+}
+
+.cp-underline {
+  width: 36px;
+  height: 2.5px;
+  background: #A51627;
+  border-radius: 2px;
+}
+
+.cp-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #DDD7CC;
+  border-radius: 12px;
+  background: #FFFDF9;
+  box-shadow: 0 4px 16px rgba(6, 77, 45, 0.03);
+}
+
+.cp-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14.5px;
+}
+
+.cp-table th {
+  background: #064D2D;
+  color: #FFFFFF;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 16px 20px;
+  letter-spacing: 0.2px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cp-table th:last-child {
+  border-right: none;
+}
+
+.cp-table th:first-child {
+  border-top-left-radius: 11px;
+}
+
+.cp-table th:last-child {
+  border-top-right-radius: 11px;
+}
+
+.cp-table td {
+  padding: 16px 20px;
+  color: #242424;
+  border-bottom: 1px solid #DDD7CC;
+  border-right: 1px solid #DDD7CC;
+  line-height: 1.55;
+  vertical-align: middle;
+}
+
+.cp-table td:last-child {
+  border-right: none;
+}
+
+.cp-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cp-table tbody tr:hover {
+  background: rgba(6, 77, 45, 0.015);
+}
+
+.cp-stage-cell {
+  font-weight: 700;
+  color: #064D2D;
+}
+
+.cp-classes-cell {
+  color: #333333;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cp-subjects-cell {
+  color: #444444;
+  font-size: 14px;
+}
+
+.cp-subject-cell {
+  font-weight: 700;
+  color: #064D2D;
+}
+
+.cp-focus-cell {
+  color: #333333;
+}
+
+.cp-note-box {
+  background: #FCF8F1;
+  border: 1px solid #DDD7CC;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-top: 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.cp-note-box p {
+  margin: 0;
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.5;
+}
+
+.cp-note-label {
+  color: #A51627;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .cp-container {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cp-page {
+    padding: 24px 0 40px;
+  }
+  .cp-container {
+    padding: 0 16px;
+  }
+  .cp-header h1 {
+    font-size: 36px;
+  }
+  .cp-header h2 {
+    font-size: 19px;
+  }
+  .cp-header p {
+    font-size: 15px;
+  }
+  .cp-section-title-wrap h2 {
+    font-size: 24px;
+  }
+  .cp-table th {
+    font-size: 16px;
+    padding: 14px 16px;
+  }
+  .cp-table td {
+    padding: 14px 16px;
+    font-size: 13.5px;
+  }
+}

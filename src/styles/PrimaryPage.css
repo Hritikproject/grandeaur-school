@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--pri-green:#075532;--pri-deep:#06452b;--pri-red:#a51d1d;--pri-gold:#e9bd50;--pri-cream:#fffaf1;--pri-ink:#24231f;--pri-muted:#5c5a54;--pri-line:#e8dfd0}
+*{box-sizing:border-box}
+.pri-page{background:var(--pri-cream);color:var(--pri-ink);font-family:'DM Sans',Arial,sans-serif;padding:32px 0 40px;overflow:hidden}
+.pri-container{width:min(1240px,calc(100% - 48px));margin:auto}
+.pri-breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:#4d4b45;margin:0 0 18px}
+.pri-breadcrumb b{color:#9a8e7d;font-weight:500}
+.pri-breadcrumb strong{font-weight:600;color:#25231f}
+.pri-hero{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:40px;margin-bottom:22px}
+.pri-hero-copy{padding:8px 0}
+.pri-kicker{display:flex;align-items:center;gap:10px;color:var(--pri-red);font-size:12px;font-weight:700;letter-spacing:.045em;margin-bottom:8px}
+.pri-kicker i{height:1.5px;width:24px;background:var(--pri-red)}
+.pri-hero h1{font:800 clamp(38px,3.8vw,56px)/1.05 'Playfair Display',Georgia,serif;color:var(--pri-green);margin:0 0 2px}
+.pri-hero h2{font:italic 700 clamp(17px,1.6vw,24px)/1.3 'Playfair Display',Georgia,serif;color:var(--pri-red);margin:0 0 10px}
+.pri-hero p{font-size:15px;line-height:1.55;color:#35332e;max-width:480px;margin:0 0 18px}
+.pri-actions{display:flex;gap:12px;flex-wrap:wrap}
+.pri-btn{height:42px;padding:0 20px;border-radius:24px;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-size:13px;font-weight:700;transition:.25s;cursor:pointer}
+.pri-btn-primary{background:var(--pri-red);color:#fff;border:1px solid var(--pri-red)}
+.pri-btn-primary:hover{background:#8e1221;transform:translateY(-1px)}
+.pri-btn-outline{border:1px solid var(--pri-green);color:#222;background:transparent;min-width:120px}
+.pri-btn-outline:hover{background:#edf3ec}
+.pri-hero-image{height:300px;border-radius:32px 14px 32px 14px;border:6px solid #f0c95f;overflow:hidden}
+.pri-hero-image img,.pri-overview-image img,.pri-activity-card img{width:100%;height:100%;object-fit:cover;display:block}
+.pri-facts{display:grid;grid-template-columns:repeat(4,1fr);background:#f8f0e2;border-radius:16px;padding:14px 18px;margin:0 0 22px}
+.pri-fact{display:flex;align-items:center;gap:12px;padding:0 16px;border-right:1px solid #dfd4c1}
+.pri-fact:last-child{border:0}
+.pri-icon{font-size:26px;line-height:1;color:var(--pri-green);width:36px;text-align:center}
+.pri-fact small,.pri-fact strong{display:block}
+.pri-fact small{font-size:12px;color:#37342e;margin-bottom:1px}
+.pri-fact strong{font-size:15px;color:#151512}
+.pri-overview{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center;margin-bottom:22px}
+.pri-overview-image{height:210px;border-radius:14px;overflow:hidden}
+.pri-section-title{font:700 24px/1.15 'Playfair Display',Georgia,serif;color:var(--pri-green);margin:0 0 8px;position:relative}
+.pri-section-title:after{content:'';display:block;width:24px;height:2px;background:var(--pri-red);margin-top:6px}
+.pri-overview-copy>p,.pri-panel p,.pri-section-heading p{font-size:13px;line-height:1.5;color:#393731;margin:0}
+.pri-values{display:grid;grid-template-columns:repeat(4,1fr);margin-top:14px}
+.pri-values>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;border-right:1px solid #e3d9ca;padding:0 6px}
+.pri-values>div:last-child{border:0}
+.pri-values span{font-size:26px;color:var(--pri-red);line-height:1}
+.pri-values strong{font-size:12px;line-height:1.25;color:#222}
+.pri-two-panels{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px}
+.pri-panel{min-height:185px;border-radius:16px;background:#f8f1e5;padding:16px 18px;position:relative;overflow:hidden}
+.pri-panel .pri-section-title{font-size:21px;margin-bottom:6px}
+.pri-panel p{max-width:480px}
+.pri-subjects{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pri-subjects span{background:#efe5d2;border-radius:16px;padding:6px 10px;font-size:11px;font-weight:700;color:#2b2924}
+.pri-teaching{background:#f4f1e8;display:flex}
+.pri-teaching-text{position:relative;z-index:1;max-width:82%}
+.pri-teaching ul{padding:0;margin:10px 0 0;list-style:none}
+.pri-teaching li{font-size:12px;margin:5px 0;padding-left:16px;position:relative}
+.pri-teaching li:before{content:'✓';position:absolute;left:0;color:var(--pri-green);font-weight:800}
+.pri-toy{position:absolute;right:15px;bottom:20px;width:90px;height:90px;display:grid;place-items:center}
+.pri-globe-icon{font-size:56px;animation:floatGlobe 4s ease-in-out infinite}
+@keyframes floatGlobe{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.pri-activities{margin-bottom:20px}
+.pri-section-heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:12px}
+.pri-section-heading .pri-section-title{margin-bottom:4px}
+.pri-section-heading a{white-space:nowrap;color:var(--pri-red);text-decoration:none;font-size:12px;font-weight:700;margin-bottom:5px}
+.pri-activity-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.pri-activity-card{border-radius:12px;overflow:hidden;background:#fff;border:1px solid #eee5d8;box-shadow:0 2px 6px #392b140d}
+.pri-activity-card img{height:95px}
+.pri-activity-card>div{height:36px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 4px}
+.pri-activity-card span{font-size:15px;color:var(--pri-red)}
+.pri-activity-card strong{font-size:11px;color:#24231f}
+.pri-faculty{margin-bottom:16px}
+.pri-faculty .pri-section-title{font-size:22px;margin-bottom:10px}
+.pri-faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pri-faculty-card{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid #eee6da;border-radius:32px;background:#fffaf4}
+.pri-avatar{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;font-size:12px}
+.pri-avatar.sage{background:#6c8c73}
+.pri-avatar.rose{background:#bd6e70}
+.pri-avatar.gold{background:#c79a45}
+.pri-avatar.blue{background:#7187a2}
+.pri-faculty-card strong,.pri-faculty-card small{display:block}
+.pri-faculty-card strong{font-size:12px;color:#222}
+.pri-faculty-card small{font-size:11px;color:#68645d;margin-top:3px}
+.pri-faq{display:grid;grid-template-columns:.32fr 1fr;gap:22px;align-items:start;margin-bottom:20px}
+.pri-faq-title h2{font:700 25px/1.05 'Playfair Display',Georgia,serif;color:var(--pri-green);margin:8px 0}
+.pri-faq-title h2:after{content:'';display:block;width:24px;height:2px;background:var(--pri-red);margin-top:10px}
+.pri-faq-title>span{font-size:36px;color:#e5d9c5;display:block;margin-left:110px;margin-top:-12px}
+.pri-faq-list{border:1px solid #eee5d9;border-radius:14px;overflow:hidden;background:#fffdfa;box-shadow:0 2px 6px #3a2b1406}
+.pri-faq-item+ .pri-faq-item{border-top:1px solid #eee7dc}
+.pri-faq-item button{border:0;background:transparent;width:100%;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;text-align:left;cursor:pointer;font:700 12px 'DM Sans',sans-serif;color:#24231f}
+.pri-faq-item button b{font-size:18px;color:var(--pri-red);line-height:1}
+.pri-faq-item p{font-size:12px;line-height:1.5;color:#5a554d;padding:0 36px 11px 14px;margin:0}
+.pri-stage-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:2px 10px 0}
+.pri-stage-nav button{border:1px solid #cfc8bb;border-radius:20px;padding:8px 14px;text-decoration:none;color:#24231f;font-size:11px;font-weight:700;white-space:nowrap;background:transparent;cursor:pointer}
+.pri-stage-nav button.active{background:var(--pri-red);border-color:var(--pri-red);color:#fff}
+
+@media(max-width:650px){
+  .pri-page{padding-top:105px;padding-bottom:30px}
+  .pri-container{width:calc(100% - 32px)}
+  .pri-breadcrumb{font-size:11px;margin-bottom:15px}
+  .pri-hero{grid-template-columns:1fr;gap:20px;margin-bottom:18px}
+  .pri-hero-copy{padding:0}
+  .pri-hero h1{font-size:36px}
+  .pri-hero h2{font-size:18px}
+  .pri-hero p{font-size:14px}
+  .pri-hero-image{height:260px;border-width:5px;border-radius:28px 14px 28px 14px}
+  .pri-actions{gap:9px}
+  .pri-btn{height:43px;padding:0 15px;font-size:12px}
+  .pri-facts{grid-template-columns:1fr 1fr;gap:16px 0;padding:17px 10px;border-radius:15px}
+  .pri-fact{border-right:0;padding:0 8px}
+  .pri-fact:nth-child(odd){border-right:1px solid #dfd4c1}
+  .pri-fact:nth-child(3),.pri-fact:nth-child(4){padding-top:12px;border-top:1px solid #dfd4c1}
+  .pri-icon{font-size:25px;width:32px}
+  .pri-fact small{font-size:11px}
+  .pri-fact strong{font-size:12px}
+  .pri-overview{grid-template-columns:1fr;gap:16px;margin-bottom:20px}
+  .pri-overview-image{height:210px}
+  .pri-section-title{font-size:25px}
+  .pri-overview-copy>p,.pri-panel p,.pri-section-heading p{font-size:13px}
+  .pri-values{margin-top:16px}
+  .pri-values>div{padding:0 4px}
+  .pri-values span{font-size:24px}
+  .pri-values strong{font-size:10px}
+  .pri-two-panels{grid-template-columns:1fr;gap:13px}
+  .pri-panel{padding:17px;min-height:unset}
+  .pri-panel .pri-section-title{font-size:23px}
+  .pri-subjects{gap:7px}
+  .pri-subjects span{font-size:10px;padding:7px 9px}
+  .pri-section-heading{align-items:flex-start;flex-direction:column;gap:7px}
+  .pri-section-heading a{margin:0}
+  .pri-activity-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .pri-activity-card img{height:105px}
+  .pri-activity-card strong{font-size:11px}
+  .pri-faculty-grid{grid-template-columns:1fr;gap:9px}
+  .pri-faculty-card{padding:7px 10px}
+  .pri-avatar{width:43px;height:43px;flex-basis:43px}
+  .pri-faq{grid-template-columns:1fr;gap:8px}
+  .pri-faq-title h2{font-size:26px;margin:0 0 8px}
+  .pri-faq-title h2 br{display:none}
+  .pri-faq-title>span{display:none}
+  .pri-faq-item button{font-size:12px;padding:13px}
+  .pri-faq-item p{font-size:12px;padding:0 35px 13px 13px}
+  .pri-stage-nav{justify-content:center;flex-wrap:wrap;gap:8px;padding:4px 0}
+  .pri-stage-nav button{font-size:10px;padding:9px 13px}
+}

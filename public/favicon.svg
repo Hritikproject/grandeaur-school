@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" fill="#07552F" rx="6"/>
+  <rect x="4" y="8" width="24" height="16" fill="none" stroke="#FFFFFF" stroke-width="2" rx="2"/>
+  <line x1="17" y1="8" x2="17" y2="24" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="10.5" y="20.5" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#FFFFFF" text-anchor="middle">G</text>
+  <text x="22.5" y="20.5" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#D9B64A" text-anchor="middle">N</text>
+</svg>
