@@ -3,6 +3,28 @@ import { ArrowUpRight, Play } from "lucide-react";
 import { HeroGallery } from "./HeroGallery";
 import { gsap } from "gsap";
 
+function RotatingBadge() {
+  return (
+    <div className="absolute right-12 top-24 z-20 hidden lg:flex items-center justify-center w-36 h-36 pointer-events-none">
+      <div className="relative w-full h-full animate-[spin_20s_linear_infinite]">
+        <svg viewBox="0 0 100 100" className="w-full h-full">
+          <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+          <text className="text-[10px] font-bold uppercase tracking-[3px] fill-[#06432f]" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+            <textPath href="#circlePath" startOffset="0%">
+              • ESTABLISHED 2006 • GRANDEAUR SCHOOL • EXCELLENCE
+            </textPath>
+          </text>
+        </svg>
+      </div>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <div className="w-12 h-12 rounded-full bg-[#990000] text-white flex items-center justify-center font-serif font-bold text-lg shadow-lg">
+          G
+        </div>
+      </div>
+    </div>
+  );
+}
+
 const headings = [
   {
     title: "WHERE LITTLE DREAMS BECOME",
@@ -55,6 +77,7 @@ export function Hero({ onExplore, onContact }) {
 
   return (
     <section ref={heroTextRef} className="relative pt-36 pb-6 overflow-hidden bg-[#fbf8f5]">
+      <RotatingBadge />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
 
         {/* Main Heading with Straight, Consistent Rotating Text */}
