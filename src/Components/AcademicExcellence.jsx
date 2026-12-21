@@ -634,6 +634,12 @@ export default function AcademicExcellence() {
           .achievement-top {
             grid-template-columns: 1fr;
           }
+          .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+          .stat-card:nth-child(3) {
+            grid-column: span 2;
+          }
           .recent-grid {
             grid-template-columns: repeat(2, 1fr);
           }
