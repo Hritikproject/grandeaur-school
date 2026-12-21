@@ -76,29 +76,21 @@ export function HeroGallery() {
 
         .photo-card {
           position: relative;
-          width: 250px;
-          flex: 0 0 250px;
+          width: 220px;
+          height: 220px;
+          flex: 0 0 220px;
+          border-radius: 50%;
           overflow: hidden;
           isolation: isolate;
-          box-shadow: none;
+          border: 5px solid #fff;
+          box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
           background: transparent;
         }
 
-        .photo-marquee-track .photo-card:nth-child(4n+1) {
-          height: 210px;
-          border-radius: 28px 28px 0 0;
-        }
-        .photo-marquee-track .photo-card:nth-child(4n+2) {
-          height: 185px;
-          border-radius: 26px 32px 0 0;
-        }
-        .photo-marquee-track .photo-card:nth-child(4n+3) {
-          height: 198px;
-          border-radius: 32px 26px 0 0;
-        }
-        .photo-marquee-track .photo-card:nth-child(4n+4) {
-          height: 210px;
-          border-radius: 26px 28px 0 0;
+        .photo-marquee-track .photo-card:nth-child(n) {
+          width: 220px;
+          height: 220px;
+          border-radius: 50%;
         }
 
         .photo-card img {
@@ -156,18 +148,22 @@ export function HeroGallery() {
 
         @media (max-width: 768px) {
           .photo-gallery-marquee {
-            height: 190px;
+            height: 170px;
           }
           .photo-marquee-track {
-            gap: 14px;
+            gap: 12px;
           }
           .photo-card {
-            width: 175px;
-            flex: 0 0 175px;
+            width: 150px;
+            height: 150px;
+            flex: 0 0 150px;
+            border-radius: 50%;
+            border: 4px solid #fff;
           }
           .photo-marquee-track .photo-card:nth-child(n) {
-            height: 165px;
-            border-radius: 22px 22px 0 0;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
           }
         }
       `}</style>
