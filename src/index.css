@@ -371,7 +371,11 @@ p, span.desc, .intro-description, .campus-subtitle {
 @media(max-width:760px){
   .site-header{height:70px;padding:0 16px;justify-content:space-between}.brand-crest{width:36px;height:41px;font-size:22px}.brand-name{font-size:14px}.header-divider{display:none}.header-actions{gap:8px}.search-button{width:38px;height:38px}.apply-button{display:none}.mobile-menu{display:grid;width:38px;height:38px}.desktop-nav{display:none;position:absolute;top:70px;left:12px;right:12px;padding:18px;background:#fffdfa;border:1px solid #eee2db;border-radius:18px;box-shadow:0 15px 35px #35110f18;align-items:stretch;gap:0;flex-direction:column}.desktop-nav.nav-open{display:flex}.desktop-nav a{padding:13px 8px;font-size:14px;border-bottom:1px solid #f1e9e3}.desktop-nav a:last-child{border:0}.desktop-nav a.active:after{display:none}.search-panel{right:12px;top:62px}.hero{padding:24px 12px 18px}.eyebrow{font-size:9px;letter-spacing:3px;gap:10px;margin-bottom:12px}.eyebrow span{width:30px}.hero-title{font-size:clamp(34px,9vw,56px);letter-spacing:-1.8px;line-height:1.02}.hero-title em{letter-spacing:-2px}.hero-copy{font-size:14px;margin:12px auto 16px}.desktop-break{display:none}.hero-actions{gap:10px;flex-wrap:wrap}.primary-button,.secondary-button{height:46px;padding:0 18px;font-size:13px}.gallery-wrap{width:calc(100% + 24px);margin-left:-12px;margin-right:-12px;margin-top:20px}.photo-card{width:240px;height:260px;flex:0 0 240px}.gallery-controls{padding:8px 2px 0}.gallery-caption{font-size:8px;letter-spacing:1.5px}.orbit-left{width:140px;height:140px;left:-95px;top:22%}.orbit-right{width:170px;height:170px;right:-115px;top:-100px}
 
-  .difference-section { padding: 55px 20px 65px; }
+  .difference-section { padding: 55px 20px 65px; text-align: center; }
+  .difference-content { text-align: center; display: flex; flex-direction: column; align-items: center; max-width: 100%; }
+  .section-eyebrow { justify-content: center; }
+  .difference-description { margin-left: auto; margin-right: auto; text-align: center; }
+  .difference-actions { justify-content: center; }
   .section-eyebrow { gap: 10px; font-size: 10px; letter-spacing: 2px; margin-bottom: 22px; }
   .section-eyebrow span { width: 25px; }
   .difference-heading { font-size: clamp(29px, 8vw, 42px); letter-spacing: -0.8px; }
