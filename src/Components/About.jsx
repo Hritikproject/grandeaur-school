@@ -29,7 +29,7 @@ export function About() {
   ];
 
   return (
-    <section id="about-us" className="relative bg-[#faf7f0] text-[#073e2d] py-24 overflow-hidden font-['Plus_Jakarta_Sans',sans-serif]">
+    <section id="about-us" className="relative bg-[#faf7f0] text-[#073e2d] py-14 overflow-hidden font-['Plus_Jakarta_Sans',sans-serif]">
       {/* Background Decorative Elements */}
       <div className="absolute top-12 left-[-80px] w-80 h-80 rounded-full border border-[#990000]/10 pointer-events-none" />
       <div className="absolute bottom-10 right-[-80px] w-96 h-96 rounded-full border border-[#990000]/10 pointer-events-none" />

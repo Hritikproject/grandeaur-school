@@ -99,7 +99,7 @@ export default function ParentTestimonials() {
 
       <style>{`
         .testimonials-section {
-          padding: 95px 0 105px;
+          padding: 50px 0 60px;
           background: #FFFFFF;
           overflow: hidden;
           position: relative;
@@ -109,7 +109,7 @@ export default function ParentTestimonials() {
         .testimonials-header {
           text-align: center;
           max-width: 800px;
-          margin: 0 auto 60px;
+          margin: 0 auto 35px;
         }
 
         .eyebrow {

@@ -86,7 +86,7 @@ export function LeadershipSection() {
   };
 
   return (
-    <section className="py-24 bg-[#FFF9F0] relative overflow-hidden font-['Plus_Jakarta_Sans',sans-serif]">
+    <section className="py-14 bg-[#FFF9F0] relative overflow-hidden font-['Plus_Jakarta_Sans',sans-serif]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section Heading */}

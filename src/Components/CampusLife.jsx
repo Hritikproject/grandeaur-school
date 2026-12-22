@@ -150,7 +150,7 @@ export default function CampusFacilities() {
         .campus-section {
           position: relative;
           width: 100%;
-          padding: 95px 0 105px;
+          padding: 50px 0 60px;
           overflow: hidden;
           background: #faf7f0;
           color: #073e2d;
