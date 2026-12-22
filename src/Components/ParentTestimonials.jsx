@@ -44,7 +44,7 @@ const testimonials = [
 ];
 
 export default function ParentTestimonials() {
-  const marqueeItems = [...testimonials, ...testimonials, ...testimonials];
+  const marqueeItems = [...testimonials, ...testimonials];
 
   return (
     <section className="testimonials-section" id="testimonials">
@@ -172,7 +172,7 @@ export default function ParentTestimonials() {
             transform: translateX(0);
           }
           to {
-            transform: translateX(calc(-33.333% - 20px));
+            transform: translateX(-50%);
           }
         }
 
