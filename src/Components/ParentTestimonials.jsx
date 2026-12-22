@@ -1,4 +1,5 @@
 import { Star } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
 
 const testimonials = [
   {
@@ -45,6 +46,32 @@ const testimonials = [
 
 export default function ParentTestimonials() {
   const marqueeItems = [...testimonials, ...testimonials];
+  const trackRef = useRef(null);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    let animationId;
+    let scrollPos = 0;
+    const speed = 0.8;
+
+    function step() {
+      if (!track) return;
+      if (!isPaused) {
+        scrollPos += speed;
+        const halfWidth = track.scrollWidth / 2;
+        if (scrollPos >= halfWidth) {
+          scrollPos = 0;
+        }
+        track.style.transform = `translateX(-${scrollPos}px)`;
+      }
+      animationId = requestAnimationFrame(step);
+    }
+
+    animationId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(animationId);
+  }, [isPaused]);
 
   return (
     <section className="testimonials-section" id="testimonials">
@@ -65,36 +92,39 @@ export default function ParentTestimonials() {
             it has made on their child’s learning, growth and confidence.
           </p>
         </div>
+      </div>
 
-        {/* INFINITE MARQUEE TRACK */}
-        <div className="marquee-wrapper">
-          <div className="marquee-track">
-            {marqueeItems.map((item, index) => (
-              <div className="testimonial-card" key={`${item.id}-${index}`}>
-                <div className="card-top">
-                  <div className="parent-avatar">
-                    <img src={item.image} alt={item.name} />
-                  </div>
-                  <div className="parent-meta">
-                    <h4>{item.name}</h4>
-                    <p className="parent-relation">{item.relation}</p>
-                    <div className="stars">
-                      {[...Array(item.rating)].map((_, i) => (
-                        <Star key={i} size={16} fill="#E9AE24" color="#E9AE24" />
-                      ))}
-                    </div>
-                  </div>
-                  <div className="quote-icon">““</div>
+      {/* INFINITE MARQUEE TRACK */}
+      <div
+        className="marquee-wrapper"
+        onMouseEnter={() => setIsPaused(true)}
+        onMouseLeave={() => setIsPaused(false)}
+      >
+        <div className="marquee-track" ref={trackRef}>
+          {marqueeItems.map((item, index) => (
+            <div className="testimonial-card" key={`${item.id}-${index}`}>
+              <div className="card-top">
+                <div className="parent-avatar">
+                  <img src={item.image} alt={item.name} />
                 </div>
-
-                <div className="card-divider" />
-
-                <p className="testimonial-text">{item.text}</p>
+                <div className="parent-meta">
+                  <h4>{item.name}</h4>
+                  <p className="parent-relation">{item.relation}</p>
+                  <div className="stars">
+                    {[...Array(item.rating)].map((_, i) => (
+                      <Star key={i} size={16} fill="#E9AE24" color="#E9AE24" />
+                    ))}
+                  </div>
+                </div>
+                <div className="quote-icon">““</div>
               </div>
-            ))}
-          </div>
-        </div>
 
+              <div className="card-divider" />
+
+              <p className="testimonial-text">{item.text}</p>
+            </div>
+          ))}
+        </div>
       </div>
 
       <style>{`
