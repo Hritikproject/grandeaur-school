@@ -417,6 +417,16 @@ p, span.desc, .intro-description, .campus-subtitle {
   .decor-circle-one { left: 65%; width: 140px; height: 140px; }
 }
 
+/* Prevent pages from sticking to sticky header and ensure clean breadcrumb spacing */
+.ey-page, .pri-page, .mid-page, .sec-page, .cur-page, .fee-page, .adm-page, .cal-page, .gallery-page, .infra-page, .tour-page, .faq-page, .contact-page, .page-shell {
+  padding-top: 125px !important;
+}
+.ey-breadcrumb, .pri-breadcrumb, .mid-breadcrumb, .sec-breadcrumb, .cur-breadcrumb, .fee-breadcrumb, .adm-breadcrumb, .cal-breadcrumb, .gallery-breadcrumb, .infra-breadcrumb, .tour-breadcrumb, .faq-breadcrumb, .contact-breadcrumb {
+  margin-top: 10px !important;
+  margin-bottom: 24px !important;
+}
+
+
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* Hide Vite dev overlay/loading line during development */
