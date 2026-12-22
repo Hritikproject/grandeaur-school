@@ -32,6 +32,8 @@ import { FaqPage } from './Components/FaqPage';
 import { ContactPage } from './Components/ContactPage';
 import { FounderMessagePage } from './Components/FounderMessagePage';
 import { PrincipalMessagePage } from './Components/PrincipalMessagePage';
+import { PrivacyPolicyPage } from './Components/PrivacyPolicyPage';
+import { TermsConditionsPage } from './Components/TermsConditionsPage';
 import { Navbar } from './Components/Navbar';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -274,7 +276,7 @@ export default function App() {
   const validPages = [
     'home', 'about', 'founder-message', 'principal-message', 'academics', 'early-years', 'primary', 'middle',
     'secondary', 'curriculum', 'academic-calendar', 'infrastructure',
-    'gallery', 'admission-info', 'fee-structure', 'campus-tour', 'faq', 'contact'
+    'gallery', 'admission-info', 'fee-structure', 'campus-tour', 'faq', 'contact', 'privacy-policy', 'terms-conditions'
   ];
 
   const [activePage, setActivePage] = useState(() => {
@@ -366,6 +368,10 @@ export default function App() {
         <FaqPage onNavigate={handleNavigate} />
       ) : activePage === 'contact' ? (
         <ContactPage onNavigate={handleNavigate} />
+      ) : activePage === 'privacy-policy' ? (
+        <PrivacyPolicyPage onNavigate={handleNavigate} />
+      ) : activePage === 'terms-conditions' ? (
+        <TermsConditionsPage onNavigate={handleNavigate} />
       ) : (
         <AcademicJourneyPage onNavigate={handleNavigate} />
       )}

@@ -43,7 +43,7 @@ export function ContactPage({ onNavigate }) {
 
         {/* Breadcrumb */}
         <nav className="contact-breadcrumb" aria-label="Breadcrumb">
-          <button onClick={() => { onNavigate('home'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-[#075C35] cursor-pointer">Home</button>
+          <button onClick={() => { onNavigate('home'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="hover:text-[#A20D2A] cursor-pointer">Home</button>
           <span>›</span>
           <strong>Contact Us</strong>
         </nav>
@@ -54,7 +54,7 @@ export function ContactPage({ onNavigate }) {
             <span /> GET IN TOUCH <span />
           </div>
           <h1 className="contact-title">
-            Contact <span className="text-[#075C35]">Us</span>
+            Contact <span className="text-[#A20D2A]">Us</span>
           </h1>
           <p className="contact-subtitle">
             Questions about admissions or the school? Call, write or visit us. We&apos;re here to help.
@@ -133,7 +133,7 @@ export function ContactPage({ onNavigate }) {
                 <p>Your message has been successfully sent. Our admissions team will get in touch with you shortly.</p>
                 <button
                   onClick={() => { setSubmitted(false); setFormData({ fullName: '', contactNumber: '', emailAddress: '', enquiryRegarding: 'General Enquiry', message: '', agreeConsent: false }); }}
-                  className="mt-4 px-6 py-2.5 bg-[#075C35] text-white rounded-full font-semibold text-sm cursor-pointer"
+                  className="mt-4 px-6 py-2.5 bg-[#A20D2A] text-white rounded-full font-semibold text-sm cursor-pointer"
                 >
                   Send Another Message
                 </button>
@@ -244,9 +244,7 @@ export function ContactPage({ onNavigate }) {
               <iframe
                 title="Grandeur School Location Map"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3442.4851965552394!2d78.0415!3d30.3565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDIxJzIzLjQiTiA3OMKwMjInMjkuNCJF!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
-                width="1000"
-                height="450"
-                style={{ border: 0 }}
+                className="w-full h-full border-0"
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

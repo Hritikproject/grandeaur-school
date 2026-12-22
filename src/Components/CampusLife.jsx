@@ -227,15 +227,6 @@ export default function CampusFacilities() {
           background: #e9e4d9;
           isolation: isolate;
           box-shadow: 0 8px 25px rgba(31, 49, 35, 0.07);
-          transition:
-            box-shadow 0.4s ease,
-            border-color 0.4s ease;
-        }
-
-        .campus-card:hover {
-          box-shadow: 0 18px 40px rgba(20, 48, 32, 0.18);
-          border-color: #a98a35;
-          z-index: 3;
         }
 
         .campus-main {
@@ -278,15 +269,11 @@ export default function CampusFacilities() {
           height: 100%;
           object-fit: cover;
           opacity: 0;
-          transform: scale(1.08);
-          transition:
-            opacity 1s ease,
-            transform 5s ease;
+          transition: opacity 1s ease;
         }
 
         .campus-image.active {
           opacity: 1;
-          transform: scale(1);
         }
 
         .campus-overlay {

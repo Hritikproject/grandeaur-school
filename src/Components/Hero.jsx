@@ -1,7 +1,29 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
-import { PhotoGlobe3D } from "./PhotoGlobe3D";
+import { ArrowUpRight, Play } from "lucide-react";
+import { HeroGallery } from "./HeroGallery";
 import { gsap } from "gsap";
+
+function RotatingBadge() {
+  return (
+    <div className="absolute right-12 top-24 z-20 hidden lg:flex items-center justify-center w-36 h-36 pointer-events-none">
+      <div className="relative w-full h-full animate-[spin_20s_linear_infinite]">
+        <svg viewBox="0 0 100 100" className="w-full h-full">
+          <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+          <text className="text-[10px] font-bold uppercase tracking-[3px] fill-[#06432f]" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
+            <textPath href="#circlePath" startOffset="0%">
+              • ESTABLISHED 2006 • GRANDEAUR SCHOOL • EXCELLENCE
+            </textPath>
+          </text>
+        </svg>
+      </div>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <div className="w-12 h-12 rounded-full bg-[#990000] text-white flex items-center justify-center font-serif font-bold text-lg shadow-lg">
+          G
+        </div>
+      </div>
+    </div>
+  );
+}
 
 const headings = [
   {
@@ -23,8 +45,8 @@ const headings = [
 ];
 
 export function Hero({ onExplore, onContact }) {
-  const heroRef = useRef(null);
-  const [currentIndex, setCurrentIndex] = useState(1); // default to "EMPOWERING MINDS TO / SHAPE TOMORROW"
+  const heroTextRef = useRef(null);
+  const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -36,17 +58,17 @@ export function Hero({ onExplore, onContact }) {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.fromTo(
-        ".hero-anim",
-        { y: 30, opacity: 0 },
+        ".hero-element",
+        { y: 25, opacity: 0 },
         {
           y: 0,
           opacity: 1,
-          duration: 1.1,
+          duration: 1,
           stagger: 0.15,
           ease: "power3.out",
         }
       );
-    }, heroRef);
+    }, heroTextRef);
 
     return () => ctx.revert();
   }, []);
@@ -54,73 +76,50 @@ export function Hero({ onExplore, onContact }) {
   const current = headings[currentIndex];
 
   return (
-    <section ref={heroRef} className="relative pt-32 pb-16 overflow-hidden bg-[#fbf8f5] font-['Plus_Jakarta_Sans',sans-serif]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section ref={heroTextRef} className="relative pt-36 pb-6 overflow-hidden bg-[#fbf8f5]">
+      <RotatingBadge />
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
 
-        {/* Two-Column Hero Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center min-h-[580px]">
-
-          {/* Left Column: Heading, Description & CTAs */}
-          <div className="lg:col-span-6 hero-anim space-y-6 text-left">
-
-            {/* Dynamic Rotating Headings */}
-            <h1 className="font-black tracking-tight leading-[1.08] uppercase min-h-[140px] sm:min-h-[160px] flex flex-col justify-center">
-              <div key={currentIndex} className="hero-rotating-text">
-                <span className="block text-[#073F2E] text-3xl sm:text-4xl lg:text-[46px] font-extrabold font-serif">
-                  {current.title}
-                </span>
-                <span className="text-[#A20D25] italic font-serif font-black block mt-1 text-4xl sm:text-5xl lg:text-[56px]">
-                  {current.highlight}
-                </span>
-              </div>
-            </h1>
-
-            {/* Supporting Paragraph */}
-            <p className="text-slate-700 text-base sm:text-lg leading-relaxed max-w-xl font-medium">
-              An inspiring place to learn, discover new interests and build the confidence to shape tomorrow.
-            </p>
-
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-              <button
-                onClick={onExplore}
-                className="flex items-center justify-center gap-2 bg-[#A20D25] hover:bg-[#800000] text-white font-bold px-8 py-4 rounded-full shadow-lg shadow-[#A20D25]/25 text-sm transition-all duration-300 group cursor-pointer"
-              >
-                <span>Explore Grandeur</span>
-                <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-              </button>
-
-              <button
-                onClick={onContact}
-                className="flex items-center justify-center gap-3 bg-white hover:bg-slate-50 text-slate-900 font-bold px-8 py-4 rounded-full border border-slate-300 shadow-sm text-sm transition-all duration-300 cursor-pointer"
-              >
-                <span>Contact Us</span>
-              </button>
-            </div>
-
+        {/* Main Heading with Straight, Consistent Rotating Text */}
+        <h1 className="hero-element font-black tracking-tight leading-[1.12] text-slate-900 mb-4 uppercase min-h-[120px] sm:min-h-[150px] flex flex-col items-center justify-center">
+          <div key={currentIndex} className="hero-rotating-text">
+            <span className="block text-slate-900 text-2xl sm:text-4xl lg:text-5xl">{current.title}</span>
+            <span className="text-[#990000] italic font-black block mt-1 text-3xl sm:text-5xl lg:text-6xl">{current.highlight}</span>
           </div>
+        </h1>
 
-          {/* Right Column: 3D Rotating Photo Globe */}
-          <div className="lg:col-span-6 hero-anim flex justify-center items-center relative">
-            <PhotoGlobe3D />
-          </div>
+        {/* Description */}
+        <p className="hero-element text-sm sm:text-lg text-slate-700 max-w-xl mx-auto font-medium leading-relaxed mb-6">
+          An inspiring place to learn, discover new interests <br className="hidden sm:inline" />
+          and build the confidence to shape tomorrow.
+        </p>
 
-        </div>
+        {/* Buttons */}
+        <div className="hero-element flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button
+            onClick={onExplore}
+            className="w-full sm:w-auto flex items-center justify-center gap-2 bg-[#990000] text-white font-bold px-7 py-3.5 rounded-full shadow-lg shadow-[#990000]/25 text-sm"
+          >
+            <span>Explore Grandeaur</span>
+            <ArrowUpRight className="w-4 h-4" />
+          </button>
 
-        {/* Bottom Tagline with Red Lines */}
-        <div className="mt-16 pt-8 flex items-center justify-center gap-6">
-          <div className="hidden sm:block flex-1 h-[2px] bg-gradient-to-r from-transparent to-[#A20D25]/60 max-w-xs" />
-          <span className="text-xs sm:text-sm font-extrabold tracking-[3.5px] uppercase text-[#25231F] text-center">
-            A PLACE TO LEARN. A WORLD TO DISCOVER.
-          </span>
-          <div className="hidden sm:block flex-1 h-[2px] bg-gradient-to-l from-transparent to-[#A20D25]/60 max-w-xs" />
+          <button
+            onClick={onContact}
+            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-slate-900 font-bold px-7 py-3.5 rounded-full border border-slate-300 shadow-sm text-sm"
+          >
+            <span>Contact Us</span>
+          </button>
         </div>
 
       </div>
 
+      {/* Bottom Gallery */}
+      <HeroGallery />
+
       <style>{`
         @keyframes slowFadeInSlide {
-          0% { opacity: 0; transform: translateY(15px); filter: blur(4px); }
+          0% { opacity: 0; transform: translateY(12px); filter: blur(4px); }
           100% { opacity: 1; transform: translateY(0); filter: blur(0px); }
         }
         .hero-rotating-text {

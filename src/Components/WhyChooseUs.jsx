@@ -184,7 +184,7 @@ export default function WhyChooseUs() {
                 <img
                   src={schoolGirlImg}
                   alt="Grandeur School Student"
-                  className="w-full h-[480px] sm:h-[540px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                  className="w-full h-[480px] sm:h-[540px] object-cover object-center"
                 />
               </div>
 

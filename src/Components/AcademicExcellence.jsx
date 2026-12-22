@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { GraduationCap, TrendingUp, Users, Trophy, FlaskConical, Award, Palette, Footprints } from 'lucide-react';
@@ -79,6 +79,31 @@ const achievements = [
 
 export default function AcademicExcellence() {
   const sectionRef = useRef(null);
+  const [transparentTrophy, setTransparentTrophy] = useState(trophyImg);
+
+  useEffect(() => {
+    const img = new Image();
+    img.src = trophyImg;
+    img.onload = () => {
+      const canvas = document.createElement("canvas");
+      canvas.width = img.naturalWidth || 600;
+      canvas.height = img.naturalHeight || 600;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0);
+      const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+      const data = imgData.data;
+      for (let i = 0; i < data.length; i += 4) {
+        const r = data[i];
+        const g = data[i + 1];
+        const b = data[i + 2];
+        if (r > 230 && g > 230 && b > 230) {
+          data[i + 3] = 0;
+        }
+      }
+      ctx.putImageData(imgData, 0, 0);
+      setTransparentTrophy(canvas.toDataURL("image/png"));
+    };
+  }, []);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -188,9 +213,9 @@ export default function AcademicExcellence() {
         {/* BOTTOM SECTION */}
         <div className="achievement-bottom">
 
-          {/* EXACT CROPPED TROPHY IMAGE FROM REFERENCE 39 */}
+          {/* CROPPED TROPHY IMAGE WITH DYNAMIC TRANSPARENCY */}
           <div className="trophy-area reveal">
-            <img src={trophyImg} alt="Grandeur School Championship Trophy" className="trophy-real-img" />
+            <img src={transparentTrophy} alt="Grandeur School Championship Trophy" className="trophy-real-img" />
           </div>
 
           {/* RECENT ACHIEVEMENTS PANEL WITH GREEN BANNER HEADER */}
@@ -292,12 +317,6 @@ export default function AcademicExcellence() {
           border-radius: 17px;
           padding: 19px 8px;
           box-shadow: 0 7px 22px rgba(70, 50, 15, 0.06);
-          transition: 0.35s;
-        }
-
-        .stat-card:hover {
-          transform: translateY(-7px);
-          box-shadow: 0 15px 28px rgba(70, 50, 15, 0.12);
         }
 
         .stat-icon {
@@ -381,12 +400,7 @@ export default function AcademicExcellence() {
           border-radius: 19px;
           background: white;
           box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
-          transition: 0.35s;
           position: relative;
-        }
-
-        .topper-card:hover {
-          transform: translateY(-8px);
         }
 
         .topper-photo {
@@ -400,11 +414,6 @@ export default function AcademicExcellence() {
           width: 100%;
           object-fit: cover;
           object-position: center top;
-          transition: transform 0.6s;
-        }
-
-        .topper-card:hover .topper-photo img {
-          transform: scale(1.07);
         }
 
         .rank {
@@ -483,12 +492,12 @@ export default function AcademicExcellence() {
 
         .trophy-area {
           border-radius: 28px;
-          overflow: hidden;
+          overflow: visible;
           background: transparent;
           display: flex;
           align-items: center;
           justify-content: center;
-          box-shadow: 0 10px 30px rgba(6, 75, 53, 0.08);
+          box-shadow: none;
         }
 
         .trophy-real-img {
@@ -496,7 +505,6 @@ export default function AcademicExcellence() {
           height: 100%;
           object-fit: contain;
           display: block;
-          mix-blend-mode: multiply;
         }
 
         /* RECENT ACHIEVEMENTS PANEL WITH GREEN BANNER */

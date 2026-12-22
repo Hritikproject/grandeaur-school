@@ -91,22 +91,28 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
             {activePage === 'home' && <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#990000] rounded-full"></span>}
           </button>
           <div className="relative group cursor-pointer py-2">
-            <div className={`flex items-center gap-1 text-sm font-semibold transition-colors ${['about', 'founder-message', 'principal-message'].includes(activePage) ? 'text-[#990000] font-bold' : 'text-slate-800 hover:text-[#990000]'}`}>
+            <button
+              onClick={() => {
+                onNavigate('about');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className={`flex items-center gap-1 text-sm font-semibold transition-colors bg-transparent border-none cursor-pointer ${['about', 'founder-message', 'principal-message'].includes(activePage) ? 'text-[#990000] font-bold' : 'text-slate-800 hover:text-[#990000]'}`}
+            >
               <span>About Us</span>
               <ChevronDown className="w-4 h-4 transition-transform group-hover:rotate-180" />
-            </div>
+            </button>
 
             {/* Dropdown Menu */}
             <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
               <div className="bg-white rounded-2xl shadow-xl border border-slate-100 py-3 px-2 flex flex-col gap-1">
                 {[
-                  { name: "About Us (Overview)", page: "about" },
                   { name: "Founder's Message", page: "founder-message" },
                   { name: "Principal's Message", page: "principal-message" }
                 ].map((item, idx) => (
                   <button
                     key={idx}
-                    onClick={() => {
+                    onClick={(e) => {
+                      e.stopPropagation();
                       onNavigate(item.page);
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
@@ -290,18 +296,29 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
             <button onClick={() => { onNavigate('home'); setMobileMenuOpen(false); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className={`text-lg font-bold text-left ${activePage === 'home' ? 'text-[#990000]' : 'text-slate-800'}`}>Home</button>
             {/* About Us Accordion in Mobile */}
             <div>
-              <button
-                onClick={() => setMobileAboutOpen(!mobileAboutOpen)}
-                className={`flex items-center justify-between w-full text-lg font-semibold text-left py-1 ${['about', 'founder-message', 'principal-message'].includes(activePage) ? 'text-[#990000]' : 'text-slate-800'}`}
-              >
-                <span>About Us</span>
-                <ChevronDown className={`w-5 h-5 transition-transform ${mobileAboutOpen ? 'rotate-180 text-[#990000]' : ''}`} />
-              </button>
+              <div className="flex items-center justify-between w-full">
+                <button
+                  onClick={() => {
+                    onNavigate('about');
+                    setMobileMenuOpen(false);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className={`text-lg font-semibold text-left py-1 ${['about', 'founder-message', 'principal-message'].includes(activePage) ? 'text-[#990000]' : 'text-slate-800'}`}
+                >
+                  About Us
+                </button>
+                <button
+                  onClick={() => setMobileAboutOpen(!mobileAboutOpen)}
+                  className="p-2 text-slate-800"
+                  aria-label="Toggle About Us Submenu"
+                >
+                  <ChevronDown className={`w-5 h-5 transition-transform ${mobileAboutOpen ? 'rotate-180 text-[#990000]' : ''}`} />
+                </button>
+              </div>
 
               {mobileAboutOpen && (
                 <div className="flex flex-col gap-2.5 pl-4 pt-3 border-l-2 border-[#990000]/30 my-2">
                   {[
-                    { name: "About Us (Overview)", page: "about" },
                     { name: "Founder's Message", page: "founder-message" },
                     { name: "Principal's Message", page: "principal-message" }
                   ].map((item, idx) => (

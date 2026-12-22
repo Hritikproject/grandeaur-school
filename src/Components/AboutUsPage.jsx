@@ -275,9 +275,9 @@ export function AboutUsPage({ onNavigate }) {
               return (
                 <div
                   key={i}
-                  className="bg-white p-8 rounded-3xl border border-[#d4b65d]/40 shadow-lg shadow-slate-900/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-[#990000]/40 group"
+                  className="bg-white p-8 rounded-3xl border border-[#d4b65d]/40 shadow-lg shadow-slate-900/5"
                 >
-                  <div className="w-14 h-14 rounded-2xl bg-[#fbece7] text-[#990000] flex items-center justify-center mb-6 shadow-sm group-hover:bg-[#990000] group-hover:text-white transition-all duration-300">
+                  <div className="w-14 h-14 rounded-2xl bg-[#fbece7] text-[#990000] flex items-center justify-center mb-6 shadow-sm">
                     <Icon className="w-7 h-7" />
                   </div>
                   <h4 className="text-xl font-bold text-[#06432f] font-serif mb-3">{v.title}</h4>

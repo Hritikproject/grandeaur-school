@@ -86,22 +86,22 @@ export default function AcademicJourney() {
             <motion.article
               key={prog.title}
               variants={cardVariants}
-              className="group relative h-[480px] rounded-[28px] overflow-hidden shadow-2xl flex flex-col justify-end p-7 transition-all duration-500 hover:-translate-y-2 bg-[#1a1715]"
+              className="group relative h-[480px] rounded-[28px] overflow-hidden shadow-2xl flex flex-col justify-end p-7 bg-[#1a1715]"
             >
               {/* Background Image with Zoom */}
               <div className="absolute inset-0 w-full h-full overflow-hidden">
                 <img
                   src={prog.image}
                   alt={prog.title}
-                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
 
               {/* Dark Gradient Overlay for Readability */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-black/10 transition-opacity duration-500 group-hover:from-black/98" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-black/10" />
 
               {/* Top-Right Arrow Button */}
-              <div className="absolute top-5 right-5 w-11 h-11 rounded-full border border-white/40 flex items-center justify-center text-white bg-black/30 backdrop-blur-sm transition-all duration-300 group-hover:translate-x-1 group-hover:bg-[#A20D2A] group-hover:border-[#A20D2A]">
+              <div className="absolute top-5 right-5 w-11 h-11 rounded-full border border-white/40 flex items-center justify-center text-white bg-black/30 backdrop-blur-sm">
                 <ArrowUpRight size={20} strokeWidth={2.2} />
               </div>
 

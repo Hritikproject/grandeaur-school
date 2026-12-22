@@ -94,9 +94,9 @@ export function AcademicJourneyPage({ onNavigate }) {
               {earlyYearsSubjects.map((sub, index) => (
                 <div
                   key={index}
-                  className="bg-[#F5F3E8] hover:bg-[#eae6d4] transition-all duration-300 rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm hover:-translate-y-1 group cursor-pointer"
+                  className="bg-[#F5F3E8] rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm"
                 >
-                  <div className="w-10 h-10 rounded-full bg-white text-[#064B2C] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-full bg-white text-[#064B2C] flex items-center justify-center shadow-sm">
                     {sub.icon}
                   </div>
                   <span className="text-[#064B2C] font-semibold text-xs sm:text-sm">
@@ -150,9 +150,9 @@ export function AcademicJourneyPage({ onNavigate }) {
               {primarySubjects.map((sub, index) => (
                 <div
                   key={index}
-                  className="bg-[#F5F3E8] hover:bg-[#eae6d4] transition-all duration-300 rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm hover:-translate-y-1 group cursor-pointer"
+                  className="bg-[#F5F3E8] rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm"
                 >
-                  <div className="w-10 h-10 rounded-full bg-white text-[#064B27] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-full bg-white text-[#064B27] flex items-center justify-center shadow-sm">
                     {sub.icon}
                   </div>
                   <span className="text-[#064B27] font-semibold text-xs sm:text-sm">
@@ -226,9 +226,9 @@ export function AcademicJourneyPage({ onNavigate }) {
               {middleSchoolSubjects.map((sub, index) => (
                 <div
                   key={index}
-                  className="bg-[#F5F3E8] hover:bg-[#eae6d4] transition-all duration-300 rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm hover:-translate-y-1 group cursor-pointer"
+                  className="bg-[#F5F3E8] rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm"
                 >
-                  <div className="w-10 h-10 rounded-full bg-white text-[#064B2C] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-full bg-white text-[#064B2C] flex items-center justify-center shadow-sm">
                     {sub.icon}
                   </div>
                   <span className="text-[#064B2C] font-semibold text-xs sm:text-sm">
@@ -282,9 +282,9 @@ export function AcademicJourneyPage({ onNavigate }) {
               {seniorSecondarySubjects.map((sub, index) => (
                 <div
                   key={index}
-                  className="bg-[#F5F3E8] hover:bg-[#eae6d4] transition-all duration-300 rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm hover:-translate-y-1 group cursor-pointer"
+                  className="bg-[#F5F3E8] rounded-2xl p-3.5 flex flex-col items-center justify-center text-center gap-2 border border-slate-200/60 shadow-sm"
                 >
-                  <div className="w-10 h-10 rounded-full bg-white text-[#064B27] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-full bg-white text-[#064B27] flex items-center justify-center shadow-sm">
                     {sub.icon}
                   </div>
                   <span className="text-[#064B27] font-semibold text-xs sm:text-sm">

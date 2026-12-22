@@ -163,7 +163,7 @@ export function LeadershipSection() {
                     </span>
                   </div>
 
-                  <h3 className="text-2xl font-bold font-serif mb-2 text-white hover:text-[#EABF45] transition-colors">
+                  <h3 className="text-2xl font-bold font-serif mb-2 text-white">
                     {leader.name}
                   </h3>
 

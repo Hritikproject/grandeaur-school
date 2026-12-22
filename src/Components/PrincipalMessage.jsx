@@ -10,13 +10,14 @@ export default function PrincipalMessage() {
           {/* Left Column: Principal Photo */}
           <div className="md:col-span-5 flex justify-center">
             <div className="relative w-full max-w-[420px]">
-              <div className="absolute inset-0 bg-[#D9A323]/20 rounded-[22px] transform rotate-2 scale-[1.02] pointer-events-none" />
               <div className="relative rounded-[20px] overflow-hidden shadow-2xl bg-[#f8f1e7]">
-                <img
-                  src={principalImg}
-                  alt="Mrs. Anjali Sharma - Principal, Grandeaur School"
-                  className="w-full h-[440px] sm:h-[500px] object-cover object-top"
-                />
+                <div className="w-full h-[440px] sm:h-[500px] overflow-hidden">
+                  <img
+                    src={principalImg}
+                    alt="Mrs. Anjali Sharma - Principal, Grandeaur School"
+                    className="w-full h-full object-cover object-top scale-[1.08]"
+                  />
+                </div>
               </div>
             </div>
           </div>

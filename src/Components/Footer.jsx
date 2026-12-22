@@ -165,24 +165,8 @@ export default function GrandeaurFooter({ onNavigate, onOpenAdmissions }) {
               </button>
             </div>
 
-            {/* PARTNER & SOCIAL */}
-            <div className="mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2 pt-6 border-t border-[#e9dcd6]">
-              {/* Partner */}
-              <div>
-                <h3 className="text-xl font-bold text-[#073f2b]">
-                  Our <span className="text-[#a90816]">Partner</span>
-                </h3>
-
-                <div className="mb-3 mt-2 h-1 w-12 rounded-full bg-[#a90816]" />
-
-                <div className="inline-flex items-center justify-center rounded-xl border border-[#ded6d0] bg-white px-5 py-2.5 shadow-sm">
-                  <span className="font-serif font-bold text-sm text-[#073f2b] tracking-wide">
-                    GRACE SCHOOL <span className="text-[10px] block text-center text-gray-500 font-sans">SFORCE GOPALGANJ</span>
-                  </span>
-                </div>
-              </div>
-
-              {/* Social */}
+            {/* SOCIAL */}
+            <div className="mt-8 pt-6 border-t border-[#e9dcd6]">
               <div>
                 <h3 className="text-xl font-bold text-[#073f2b]">
                   Follow Us <span className="text-[#a90816]">On</span>
@@ -227,16 +211,12 @@ export default function GrandeaurFooter({ onNavigate, onOpenAdmissions }) {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs sm:text-sm">
-            <button onClick={() => { if (onNavigate) { onNavigate('faq'); window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className="transition-colors hover:text-[#f4d6a0] cursor-pointer bg-transparent border-none text-white">
+            <button onClick={() => { if (onNavigate) { onNavigate('privacy-policy'); window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className="transition-colors hover:text-[#f4d6a0] cursor-pointer bg-transparent border-none text-white">
               Privacy Policy
             </button>
             <span className="hidden text-white/50 sm:inline">|</span>
-            <button onClick={() => { if (onNavigate) { onNavigate('faq'); window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className="transition-colors hover:text-[#f4d6a0] cursor-pointer bg-transparent border-none text-white">
+            <button onClick={() => { if (onNavigate) { onNavigate('terms-conditions'); window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className="transition-colors hover:text-[#f4d6a0] cursor-pointer bg-transparent border-none text-white">
               Terms & Conditions
-            </button>
-            <span className="hidden text-white/50 sm:inline">|</span>
-            <button onClick={() => { if (onNavigate) { onNavigate('gallery'); window.scrollTo({ top: 0, behavior: 'smooth' }); } }} className="transition-colors hover:text-[#f4d6a0] cursor-pointer bg-transparent border-none text-white">
-              Sitemap
             </button>
           </div>
         </div>
