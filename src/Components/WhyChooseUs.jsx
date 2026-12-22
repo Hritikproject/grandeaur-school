@@ -175,7 +175,7 @@ export default function WhyChooseUs() {
             <div className="why-photo-wrap relative w-full max-w-[500px]">
 
               {/* Main Photograph Container */}
-              <div className="relative rounded-[28px] overflow-hidden border-2 border-[#D9A323] shadow-2xl bg-[#fff] z-10 mx-auto max-w-[420px]">
+              <div className="relative rounded-[28px] overflow-hidden shadow-2xl bg-[#fff] z-10 mx-auto max-w-[420px]">
                 <img
                   src={schoolGirlImg}
                   alt="Grandeur School Student"
