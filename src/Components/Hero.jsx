@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { HeroGallery } from "./HeroGallery";
 import { PhotoGlobeView } from "./PhotoGlobeView";
 import { gsap } from "gsap";
 
@@ -55,7 +54,7 @@ export function Hero({ onExplore, onContact }) {
   const current = headings[currentIndex];
 
   return (
-    <section ref={heroTextRef} className="relative pt-28 pb-6 overflow-hidden bg-[#fbf8f5]">
+    <section ref={heroTextRef} className="relative pt-28 pb-16 overflow-hidden bg-[#fbf8f5]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Main Grid: Left Text & Buttons, Right 3D Rotating Globe */}
@@ -103,11 +102,6 @@ export function Hero({ onExplore, onContact }) {
 
       </div>
 
-      {/* Bottom Gallery */}
-      <div className="mt-8">
-        <HeroGallery />
-      </div>
-
       <style>{`
         @keyframes slowFadeInSlide {
           0% { opacity: 0; transform: translateY(12px); filter: blur(4px); }
@@ -121,4 +115,5 @@ export function Hero({ onExplore, onContact }) {
     </section>
   );
 }
+
 
