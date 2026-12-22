@@ -32,7 +32,7 @@ export function PhotoGlobeView({
   pauseOnHover = false,
   gridColor = '#FFFFFF',
   gridWidth = 8,
-  orbitArrow = true,
+  orbitArrow = false,
   orbitColor = '#E60012',
   orbitTilt = 20,
   floating = true,
