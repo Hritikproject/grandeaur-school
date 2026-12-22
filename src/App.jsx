@@ -166,7 +166,7 @@ const features = [
   },
 ];
 
-function DifferenceSection({ onNavigateToAbout }) {
+function StatisticsBar() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       document.querySelectorAll('.stat-number').forEach((element) => {
@@ -192,6 +192,24 @@ function DifferenceSection({ onNavigateToAbout }) {
     return () => ctx.revert();
   }, []);
 
+  return (
+    <div className="max-w-[1240px] mx-auto px-6 sm:px-8 py-4 bg-[#FFF9F1]">
+      <div className="stats-bar">
+        {statistics.map((stat) => (
+          <div className="stat-item" key={stat.label}>
+            <Icon type={stat.icon} className="stat-icon" />
+            <div className="stat-copy">
+              <strong className="stat-number" data-value={stat.number}>0</strong>
+              <span>{stat.suffix} {stat.label}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function DifferenceSection({ onNavigateToAbout }) {
   const renderWords = (text, highlight = false) =>
     text.split(' ').map((word, index) => (
       <span className="word-mask" key={`${word}-${index}`}>
@@ -251,18 +269,6 @@ function DifferenceSection({ onNavigateToAbout }) {
               </article>
             ))}
           </div>
-        </div>
-
-        <div className="stats-bar">
-          {statistics.map((stat) => (
-            <div className="stat-item" key={stat.label}>
-              <Icon type={stat.icon} className="stat-icon" />
-              <div className="stat-copy">
-                <strong className="stat-number" data-value={stat.number}>0</strong>
-                <span>{stat.suffix} {stat.label}</span>
-              </div>
-            </div>
-          ))}
         </div>
       </div>
 
@@ -328,6 +334,7 @@ export default function App() {
             onExplore={() => { handleNavigate('about'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
             onContact={() => { handleNavigate('contact'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           />
+          <StatisticsBar />
           <DifferenceSection onNavigateToAbout={() => handleNavigate('about')} />
           <PrincipalMessage />
           <WhyChooseUs />
