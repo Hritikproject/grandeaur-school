@@ -288,25 +288,6 @@ export function AboutUsPage({ onNavigate }) {
           </div>
         </div>
 
-        {/* Milestones / History Timeline */}
-        <div className="bg-white p-10 sm:p-14 rounded-3xl border border-slate-200/80 shadow-xl mb-16">
-          <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
-            <h3 className="text-3xl font-extrabold font-serif text-[#06432f]">Our Journey Through Time</h3>
-            <p className="text-slate-600 text-sm font-medium">Key milestones in our 25-year history of educational distinction.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {milestones.map((m, idx) => (
-              <div key={idx} className="relative p-6 rounded-2xl bg-[#faf7f0] border border-slate-200/80 flex flex-col justify-between">
-                <div>
-                  <span className="text-3xl font-serif font-extrabold text-[#990000] block mb-2">{m.year}</span>
-                  <h4 className="text-lg font-bold text-[#06432f] mb-2">{m.title}</h4>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{m.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
         {/* Messages from Leadership */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
