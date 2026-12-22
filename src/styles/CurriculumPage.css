@@ -73,7 +73,7 @@
 
 .cp-header h2 {
   font-family: 'Playfair Display', Georgia, serif;
-  font-style: italic;
+  font-style: normal;
   font-size: clamp(20px, 2vw, 25px);
   font-weight: 600;
   color: #A51627;

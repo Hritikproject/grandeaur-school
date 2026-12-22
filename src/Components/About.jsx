@@ -48,7 +48,7 @@ export function About() {
 
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight font-serif text-[#06432f] leading-tight">
             A Legacy of Excellence, <br />
-            <span className="text-[#990000] italic">Innovation & Character</span>
+            <span className="text-[#990000]">Innovation & Character</span>
           </h2>
 
           <p className="text-slate-700 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto font-medium">

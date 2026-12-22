@@ -34,7 +34,7 @@ export default function PrincipalMessage() {
             {/* Main Heading */}
             <h2 className="text-[32px] sm:text-[42px] font-serif font-bold tracking-tight leading-[1.15] mb-4">
               <span className="text-[#073F2E]">A Message from</span>{' '}
-              <span className="text-[#A20D25] italic font-serif">Our Principal</span>
+              <span className="text-[#A20D25] font-serif">Our Principal</span>
             </h2>
 
             {/* Golden Underline */}
@@ -43,7 +43,7 @@ export default function PrincipalMessage() {
             {/* Quote Box */}
             <div className="relative bg-white/90 border border-[#f0dcd4] rounded-2xl p-6 sm:p-8 shadow-[0_10px_30px_rgba(73,30,22,0.06)] mb-6">
               <span className="absolute top-4 left-4 text-[#A20D25]/20 font-serif text-6xl leading-none select-none pointer-events-none">“</span>
-              <p className="relative z-10 text-[#2C2522] text-[16px] sm:text-[18px] leading-[1.75] font-normal italic">
+              <p className="relative z-10 text-[#2C2522] text-[16px] sm:text-[18px] leading-[1.75] font-normal">
                 “At Grandeaur School, we believe education goes beyond textbooks. Our aim is to nurture confident, compassionate and curious individuals who are prepared to thrive in a changing world. We provide a safe, inclusive and inspiring environment where every child can discover their strengths, pursue their passions and grow into a responsible global citizen.”
               </p>
               <span className="absolute bottom-1 right-6 text-[#A20D25]/20 font-serif text-6xl leading-none select-none pointer-events-none">”</span>

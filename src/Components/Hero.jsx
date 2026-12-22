@@ -65,7 +65,7 @@ export function Hero({ onExplore, onContact }) {
             <h1 className="hero-element font-black tracking-tight leading-[1.12] text-slate-900 mb-4 uppercase min-h-[120px] sm:min-h-[150px] flex flex-col justify-center">
               <div key={currentIndex} className="hero-rotating-text">
                 <span className="block text-slate-900 text-2xl sm:text-4xl lg:text-5xl">{current.title}</span>
-                <span className="text-[#990000] italic font-black block mt-1 text-3xl sm:text-5xl lg:text-6xl">{current.highlight}</span>
+                <span className="text-[#990000] font-black block mt-1 text-3xl sm:text-5xl lg:text-6xl">{current.highlight}</span>
               </div>
             </h1>
 

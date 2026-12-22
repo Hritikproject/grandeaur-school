@@ -323,7 +323,7 @@ export default function AcademicExcellence() {
 
         .intro h2 em {
           color: #920d2c;
-          font-style: italic;
+          font-style: normal;
         }
 
         .intro-description {

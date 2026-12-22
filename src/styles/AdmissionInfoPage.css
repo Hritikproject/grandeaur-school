@@ -80,7 +80,7 @@
 
 .admin-hero h2 {
   font-family: 'Playfair Display', Georgia, serif;
-  font-style: italic;
+  font-style: normal;
   font-size: clamp(20px, 2.2vw, 26px);
   font-weight: 600;
   color: #A71925;
@@ -187,7 +187,7 @@
 .admin-section-subtitle {
   font-size: 15px;
   color: #626262;
-  font-style: italic;
+  font-style: normal;
   margin: 0;
 }
 

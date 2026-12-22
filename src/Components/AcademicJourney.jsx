@@ -66,7 +66,7 @@ export default function AcademicJourney() {
 
           <h2 className="text-[36px] sm:text-[48px] font-serif font-bold tracking-tight leading-[1.15] mb-4">
             <span className="text-[#064B36]">A Structured Path for</span>{' '}
-            <span className="text-[#A20D2A] italic">Every Learner</span>
+            <span className="text-[#A20D2A]">Every Learner</span>
           </h2>
 
           <p className="text-[#4A433F] text-[16px] sm:text-[18px] leading-relaxed">

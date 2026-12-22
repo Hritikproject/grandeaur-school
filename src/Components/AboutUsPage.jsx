@@ -397,7 +397,7 @@ export function AboutUsPage({ onNavigate }) {
         .gs-journey-title em {
           color: #A30F32;
           font-weight: 700;
-          font-style: italic;
+          font-style: normal;
           white-space: nowrap;
         }
 
@@ -441,7 +441,7 @@ export function AboutUsPage({ onNavigate }) {
           color: #124B30;
           font-size: 16px;
           font-weight: 600;
-          font-style: italic;
+          font-style: normal;
           line-height: 1.45;
           margin: 0;
         }

@@ -114,7 +114,7 @@ p, span.desc, .intro-description, .campus-subtitle {
 
 .heading-highlight {
   color: var(--red);
-  font-style: italic;
+  font-style: normal;
 }
 
 .word-mask {

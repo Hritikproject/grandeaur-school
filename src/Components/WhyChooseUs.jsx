@@ -135,7 +135,7 @@ export default function WhyChooseUs() {
 
               <h2 className="text-[36px] sm:text-[46px] font-serif font-bold tracking-tight leading-[1.15] mb-5">
                 <span className="block text-[#064B38]">More Than Education,</span>
-                <span className="block text-[#A50020] italic">A Foundation for Life</span>
+                <span className="block text-[#A50020]">A Foundation for Life</span>
               </h2>
 
               <p className="text-[#3A3330] text-[16px] sm:text-[18px] leading-relaxed max-w-2xl">

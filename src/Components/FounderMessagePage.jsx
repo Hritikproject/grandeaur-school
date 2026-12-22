@@ -67,7 +67,7 @@ export function FounderMessagePage({ onNavigate }) {
                   <p className="text-sm text-slate-500">Founder & Chairman</p>
                 </div>
                 {/* Signature facsimile */}
-                <div className="font-serif italic text-2xl text-[#990000] font-bold tracking-wider opacity-90">
+                <div className="font-serif text-2xl text-[#990000] font-bold tracking-wider opacity-90">
                   R. K. Sharma
                 </div>
               </div>

@@ -81,7 +81,7 @@ export function AcademicJourneyPage({ onNavigate }) {
               <h1 className="text-3xl sm:text-5xl font-bold font-serif text-[#064B2C] tracking-tight leading-[1.15]">
                 Early Years
               </h1>
-              <p className="text-xl sm:text-2xl font-serif italic text-[#8F1018] leading-snug">
+              <p className="text-xl sm:text-2xl font-serif text-[#8F1018] leading-snug">
                 Where Learning Begins with Wonder
               </p>
             </div>
@@ -137,7 +137,7 @@ export function AcademicJourneyPage({ onNavigate }) {
               <h2 className="text-3xl sm:text-5xl font-bold font-serif text-[#064B27] tracking-tight leading-[1.15]">
                 Primary
               </h2>
-              <p className="text-xl sm:text-2xl font-serif italic text-[#A51E22] leading-snug">
+              <p className="text-xl sm:text-2xl font-serif text-[#A51E22] leading-snug">
                 Building Strong Foundations in Reading, Number and Thinking
               </p>
             </div>
@@ -213,7 +213,7 @@ export function AcademicJourneyPage({ onNavigate }) {
               <h2 className="text-3xl sm:text-5xl font-bold font-serif text-[#064B2C] tracking-tight leading-[1.15]">
                 Middle School
               </h2>
-              <p className="text-xl sm:text-2xl font-serif italic text-[#8F1018] leading-snug">
+              <p className="text-xl sm:text-2xl font-serif text-[#8F1018] leading-snug">
                 Exploring Ideas, Building Skills and Shaping Character
               </p>
             </div>
@@ -269,7 +269,7 @@ export function AcademicJourneyPage({ onNavigate }) {
               <h2 className="text-3xl sm:text-5xl font-bold font-serif text-[#064B27] tracking-tight leading-[1.15]">
                 Senior Secondary
               </h2>
-              <p className="text-xl sm:text-2xl font-serif italic text-[#A51E22] leading-snug">
+              <p className="text-xl sm:text-2xl font-serif text-[#A51E22] leading-snug">
                 Future-Ready Pathways for University and Career Excellence
               </p>
             </div>
