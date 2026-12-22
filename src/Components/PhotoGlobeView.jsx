@@ -81,13 +81,15 @@ export function PhotoGlobeView({
     fillLight.position.set(-5, -3, -5);
     scene.add(fillLight);
 
-    // 5. Generate Equirectangular Photo Collage Texture
+    // 5. Generate Equirectangular Photo Collage Texture (Ultra high resolution 8K for extreme clarity)
     const canvas = document.createElement('canvas');
-    const texWidth = 4096;
-    const texHeight = 2048;
+    const texWidth = 8192;
+    const texHeight = 4096;
     canvas.width = texWidth;
     canvas.height = texHeight;
     const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
 
     const totalCells = columns * rows;
     const cellWidth = texWidth / columns;
@@ -98,6 +100,10 @@ export function PhotoGlobeView({
     texture.wrapT = THREE.ClampToEdgeWrapping;
     texture.generateMipmaps = true;
     texture.minFilter = THREE.LinearMipmapLinearFilter;
+    texture.magFilter = THREE.LinearFilter;
+    if (renderer) {
+      texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    }
 
     // Load images and draw collage
     let loadedCount = 0;
@@ -159,9 +165,9 @@ export function PhotoGlobeView({
 
         ctx.restore();
 
-        // White grid borders
+        // White grid borders (clean & crisp)
         ctx.strokeStyle = gridColor;
-        ctx.lineWidth = gridWidth;
+        ctx.lineWidth = gridWidth * 2; // scaled for 8K texture
         ctx.strokeRect(x, y, cellWidth, cellHeight);
       }
 
@@ -185,37 +191,40 @@ export function PhotoGlobeView({
     globeGroup.add(globeMesh);
     scene.add(globeGroup);
 
-    // 7. Red Orbital Arrow
+    // 7. Red Orbital Arrow (Matching reference image exact ring tilt & shape)
     if (orbitArrow) {
       orbitGroup = new THREE.Group();
-      const orbitRadius = sphereRadius * 1.28;
-      const tubeRadius = 0.035;
-      const torusGeo = new THREE.TorusGeometry(orbitRadius, tubeRadius, 32, 200);
+      const orbitRadius = sphereRadius * 1.32;
+      const tubeRadius = 0.03;
+      const torusGeo = new THREE.TorusGeometry(orbitRadius, tubeRadius, 48, 250);
       const orbitMat = new THREE.MeshStandardMaterial({
         color: orbitColor,
         emissive: 0x990000,
-        emissiveIntensity: 0.5,
-        roughness: 0.2,
-        metalness: 0.8,
+        emissiveIntensity: 0.6,
+        roughness: 0.25,
+        metalness: 0.7,
       });
 
       const torusMesh = new THREE.Mesh(torusGeo, orbitMat);
       orbitGroup.add(torusMesh);
 
-      // Arrowhead cone at the front/top of orbit
-      const coneGeo = new THREE.ConeGeometry(0.12, 0.3, 16);
+      // Arrowhead cone at the right/front edge of orbit matching reference image
+      const coneGeo = new THREE.ConeGeometry(0.14, 0.35, 16);
       const coneMat = new THREE.MeshStandardMaterial({
         color: orbitColor,
-        emissive: 0xff3333,
-        emissiveIntensity: 0.8,
+        emissive: 0xff2222,
+        emissiveIntensity: 0.9,
       });
       const arrowhead = new THREE.Mesh(coneGeo, coneMat);
-      arrowhead.position.set(orbitRadius, 0, 0);
-      arrowhead.rotation.z = -Math.PI / 2;
+      arrowhead.position.set(orbitRadius * 0.95, 0.1, 0.2);
+      arrowhead.rotation.z = -Math.PI / 1.8;
+      arrowhead.rotation.x = Math.PI / 4;
       orbitGroup.add(arrowhead);
 
-      orbitGroup.rotation.x = THREE.MathUtils.degToRad(orbitTilt);
-      orbitGroup.rotation.y = THREE.MathUtils.degToRad(15);
+      // Exact tilt angles matching reference image 197.png
+      orbitGroup.rotation.x = THREE.MathUtils.degToRad(32);
+      orbitGroup.rotation.y = THREE.MathUtils.degToRad(-28);
+      orbitGroup.rotation.z = THREE.MathUtils.degToRad(18);
       scene.add(orbitGroup);
     }
 
