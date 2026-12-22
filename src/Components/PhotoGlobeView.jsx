@@ -105,25 +105,6 @@ export function PhotoGlobeView({
       texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
     }
 
-    // Load images and draw collage
-    let loadedCount = 0;
-    const imgElements = images.map(src => {
-      const img = new Image();
-      img.crossOrigin = 'anonymous';
-      img.onload = () => {
-        loadedCount++;
-        if (loadedCount === images.length || loadedCount >= 1) {
-          drawCollage();
-        }
-      };
-      img.onerror = () => {
-        loadedCount++;
-        drawCollage();
-      };
-      img.src = src;
-      return img;
-    });
-
     function drawCollage() {
       ctx.fillStyle = '#f8f5f0';
       ctx.fillRect(0, 0, texWidth, texHeight);
@@ -174,6 +155,24 @@ export function PhotoGlobeView({
       texture.needsUpdate = true;
     }
 
+    // Load images and draw collage
+    let loadedCount = 0;
+    const imgElements = images.map(src => {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        loadedCount++;
+        drawCollage();
+      };
+      img.onerror = () => {
+        loadedCount++;
+        drawCollage();
+      };
+      img.src = src;
+      return img;
+    });
+
+    // Draw instantly with available/fallback data
     drawCollage();
 
     // 6. Globe Mesh

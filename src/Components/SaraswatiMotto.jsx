@@ -14,10 +14,10 @@ export function SaraswatiMotto() {
       gsap.fromTo(
         bgRef.current,
         {
-          backgroundPosition: "center 10%",
+          backgroundPosition: "center 30%",
         },
         {
-          backgroundPosition: "center 70%",
+          backgroundPosition: "center 55%",
           ease: "none",
           scrollTrigger: {
             trigger: sectionRef.current,
@@ -79,6 +79,7 @@ export function SaraswatiMotto() {
           inset: -20%;
           z-index: -2;
           background-size: cover;
+          background-position: center 30%;
           background-repeat: no-repeat;
           will-change: background-position;
         }
