@@ -80,6 +80,32 @@ const achievements = [
 export default function AcademicExcellence() {
   const sectionRef = useRef(null);
   const [transparentTrophy, setTransparentTrophy] = useState(trophyImg);
+  const marqueeTrackRef = useRef(null);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    const track = marqueeTrackRef.current;
+    if (!track) return;
+    let animationId;
+    let scrollPos = 0;
+    const speed = 0.7;
+
+    function step() {
+      if (!track) return;
+      if (!isPaused) {
+        scrollPos += speed;
+        const halfWidth = track.scrollWidth / 2;
+        if (scrollPos >= halfWidth) {
+          scrollPos = 0;
+        }
+        track.style.transform = `translateX(-${scrollPos}px)`;
+      }
+      animationId = requestAnimationFrame(step);
+    }
+
+    animationId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(animationId);
+  }, [isPaused]);
 
   useEffect(() => {
     const img = new Image();
@@ -184,8 +210,12 @@ export default function AcademicExcellence() {
               <span className="laurel">❧</span>
             </div>
 
-            <div className="marquee">
-              <div className="marquee-track">
+            <div
+              className="marquee"
+              onMouseEnter={() => setIsPaused(true)}
+              onMouseLeave={() => setIsPaused(false)}
+            >
+              <div className="marquee-track" ref={marqueeTrackRef}>
                 {[...toppers, ...toppers].map((topper, index) => (
                   <div className="topper-card" key={`${topper.name}-${index}`}>
                     <div className="topper-photo">
