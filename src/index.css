@@ -419,7 +419,7 @@ p, span.desc, .intro-description, .campus-subtitle {
 
 /* Prevent pages from sticking to sticky header and ensure clean breadcrumb spacing */
 .ey-page, .pri-page, .mid-page, .sec-page, .cur-page, .fee-page, .adm-page, .cal-page, .gallery-page, .infra-page, .tour-page, .faq-page, .contact-page, .page-shell {
-  padding-top: 125px !important;
+  padding-top: 155px !important;
 }
 .ey-breadcrumb, .pri-breadcrumb, .mid-breadcrumb, .sec-breadcrumb, .cur-breadcrumb, .fee-breadcrumb, .adm-breadcrumb, .cal-breadcrumb, .gallery-breadcrumb, .infra-breadcrumb, .tour-breadcrumb, .faq-breadcrumb, .contact-breadcrumb {
   margin-top: 10px !important;
