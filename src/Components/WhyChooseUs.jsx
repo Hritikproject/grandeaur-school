@@ -170,14 +170,9 @@ export default function WhyChooseUs() {
 
           </div>
 
-          {/* Right Column: Photo with Burgundy Arch/Circle Background */}
+          {/* Right Column: Photo */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="why-photo-wrap relative w-full max-w-[500px]">
-
-              {/* Large Burgundy Decorative Background Shape */}
-              <div className="why-decor-circle absolute -right-8 -top-8 w-[440px] h-[440px] rounded-full bg-[#A50020] border-4 border-[#D9A329]/40 shadow-2xl overflow-hidden hidden sm:block pointer-events-none opacity-95">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#A50020] to-[#750015]" />
-              </div>
 
               {/* Main Photograph Container */}
               <div className="relative rounded-[28px] overflow-hidden border-2 border-[#D9A323] shadow-2xl bg-[#fff] z-10 mx-auto max-w-[420px]">
