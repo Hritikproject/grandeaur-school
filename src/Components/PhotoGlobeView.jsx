@@ -228,21 +228,21 @@ export function PhotoGlobeView({
       scene.add(orbitGroup);
     }
 
-    // 8. Floating Shadow
+    // 8. Floating Shadow (Refined elliptical soft shadow matching reference)
     if (shadow) {
       const shadowCanvas = document.createElement('canvas');
-      shadowCanvas.width = 256;
+      shadowCanvas.width = 512;
       shadowCanvas.height = 256;
       const sCtx = shadowCanvas.getContext('2d');
-      const gradient = sCtx.createRadialGradient(128, 128, 10, 128, 128, 120);
-      gradient.addColorStop(0, 'rgba(0, 0, 0, 0.45)');
-      gradient.addColorStop(0.5, 'rgba(0, 0, 0, 0.2)');
+      const gradient = sCtx.createRadialGradient(256, 128, 5, 256, 128, 220);
+      gradient.addColorStop(0, 'rgba(0, 0, 0, 0.55)');
+      gradient.addColorStop(0.4, 'rgba(0, 0, 0, 0.25)');
       gradient.addColorStop(1, 'rgba(0, 0, 0, 0)');
       sCtx.fillStyle = gradient;
-      sCtx.fillRect(0, 0, 256, 256);
+      sCtx.fillRect(0, 0, 512, 256);
 
       const shadowTex = new THREE.CanvasTexture(shadowCanvas);
-      const planeGeo = new THREE.PlaneGeometry(4.5, 4.5);
+      const planeGeo = new THREE.PlaneGeometry(4.2, 1.8);
       const planeMat = new THREE.MeshBasicMaterial({
         map: shadowTex,
         transparent: true,
@@ -250,7 +250,7 @@ export function PhotoGlobeView({
       });
       shadowMesh = new THREE.Mesh(planeGeo, planeMat);
       shadowMesh.rotation.x = -Math.PI / 2;
-      shadowMesh.position.set(0, -2.8, 0);
+      shadowMesh.position.set(0, -2.35, 0);
       scene.add(shadowMesh);
     }
 
