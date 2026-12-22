@@ -116,7 +116,7 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
                       onNavigate(item.page);
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className={`px-4 py-2.5 rounded-xl text-sm font-medium transition-colors text-left w-full ${activePage === item.page ? 'text-[#990000] bg-[#fbf8f5] font-bold' : 'text-slate-700 hover:text-[#990000] hover:bg-[#fbf8f5]'}`}
+                    className={`px-4 py-2.5 rounded-xl text-sm transition-colors text-left w-full ${activePage === item.page ? 'text-[#990000] bg-[#fbf8f5] font-bold' : 'text-slate-800 font-semibold hover:text-[#990000] hover:bg-[#fbf8f5]'}`}
                   >
                     {item.name}
                   </button>
@@ -142,18 +142,17 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
                   { name: "Curriculum", page: "curriculum" },
                   { name: "Academic calendar", page: "academic-calendar" }
                 ].map((item, idx) => (
-                  <a
+                  <button
                     key={idx}
-                    href="#academics"
                     onClick={(e) => {
-                      e.preventDefault();
+                      e.stopPropagation();
                       onNavigate(item.page);
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className="px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-[#990000] hover:bg-[#fbf8f5] transition-colors text-left"
+                    className={`px-4 py-2.5 rounded-xl text-sm transition-colors text-left w-full ${activePage === item.page ? 'text-[#990000] bg-[#fbf8f5] font-bold' : 'text-slate-800 font-semibold hover:text-[#990000] hover:bg-[#fbf8f5]'}`}
                   >
                     {item.name}
-                  </a>
+                  </button>
                 ))}
               </div>
             </div>
@@ -173,11 +172,12 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
                 ].map((item, idx) => (
                   <button
                     key={idx}
-                    onClick={() => {
+                    onClick={(e) => {
+                      e.stopPropagation();
                       onNavigate(item.page);
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className="px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-[#990000] hover:bg-[#fbf8f5] transition-colors text-left w-full"
+                    className={`px-4 py-2.5 rounded-xl text-sm transition-colors text-left w-full ${activePage === item.page ? 'text-[#990000] bg-[#fbf8f5] font-bold' : 'text-slate-800 font-semibold hover:text-[#990000] hover:bg-[#fbf8f5]'}`}
                   >
                     {item.name}
                   </button>
@@ -202,25 +202,12 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
                 ].map((item, idx) => (
                   <button
                     key={idx}
-                    onClick={() => {
-                      if (item.page === 'fee-structure') {
-                        onNavigate('fee-structure');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      } else if (item.page === 'admission-info') {
-                        onNavigate('admission-info');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      } else if (item.page === 'campus-tour') {
-                        onNavigate('campus-tour');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      } else if (item.page === 'faq') {
-                        onNavigate('faq');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      } else {
-                        onNavigate('admission-info');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      }
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onNavigate(item.page);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className="px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:text-[#990000] hover:bg-[#fbf8f5] transition-colors text-left w-full"
+                    className={`px-4 py-2.5 rounded-xl text-sm transition-colors text-left w-full ${activePage === item.page ? 'text-[#990000] bg-[#fbf8f5] font-bold' : 'text-slate-800 font-semibold hover:text-[#990000] hover:bg-[#fbf8f5]'}`}
                   >
                     {item.name}
                   </button>
@@ -329,7 +316,7 @@ export function Navbar({ onOpenAdmissions, activePage, onNavigate }) {
                         setMobileMenuOpen(false);
                         window.scrollTo({ top: 0, behavior: 'smooth' });
                       }}
-                      className={`text-base font-medium text-left py-1.5 ${activePage === item.page ? 'text-[#990000] font-bold' : 'text-slate-600 hover:text-[#990000]'}`}
+                      className={`text-base font-semibold text-left py-1.5 ${activePage === item.page ? 'text-[#990000] font-bold' : 'text-slate-800 hover:text-[#990000]'}`}
                     >
                       {item.name}
                     </button>
