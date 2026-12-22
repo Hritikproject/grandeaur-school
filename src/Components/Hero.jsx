@@ -1,29 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, Play } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { HeroGallery } from "./HeroGallery";
+import { PhotoGlobeView } from "./PhotoGlobeView";
 import { gsap } from "gsap";
-
-function RotatingBadge() {
-  return (
-    <div className="absolute right-12 top-24 z-20 hidden lg:flex items-center justify-center w-36 h-36 pointer-events-none">
-      <div className="relative w-full h-full animate-[spin_20s_linear_infinite]">
-        <svg viewBox="0 0 100 100" className="w-full h-full">
-          <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
-          <text className="text-[10px] font-bold uppercase tracking-[3px] fill-[#06432f]" style={{ fontFamily: 'Plus Jakarta Sans, sans-serif' }}>
-            <textPath href="#circlePath" startOffset="0%">
-              • ESTABLISHED 2006 • GRANDEAUR SCHOOL • EXCELLENCE
-            </textPath>
-          </text>
-        </svg>
-      </div>
-      <div className="absolute inset-0 flex items-center justify-center">
-        <div className="w-12 h-12 rounded-full bg-[#990000] text-white flex items-center justify-center font-serif font-bold text-lg shadow-lg">
-          G
-        </div>
-      </div>
-    </div>
-  );
-}
 
 const headings = [
   {
@@ -76,46 +55,58 @@ export function Hero({ onExplore, onContact }) {
   const current = headings[currentIndex];
 
   return (
-    <section ref={heroTextRef} className="relative pt-36 pb-6 overflow-hidden bg-[#fbf8f5]">
-      <RotatingBadge />
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+    <section ref={heroTextRef} className="relative pt-28 pb-6 overflow-hidden bg-[#fbf8f5]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-        {/* Main Heading with Straight, Consistent Rotating Text */}
-        <h1 className="hero-element font-black tracking-tight leading-[1.12] text-slate-900 mb-4 uppercase min-h-[120px] sm:min-h-[150px] flex flex-col items-center justify-center">
-          <div key={currentIndex} className="hero-rotating-text">
-            <span className="block text-slate-900 text-2xl sm:text-4xl lg:text-5xl">{current.title}</span>
-            <span className="text-[#990000] italic font-black block mt-1 text-3xl sm:text-5xl lg:text-6xl">{current.highlight}</span>
+        {/* Main Grid: Left Text & Buttons, Right 3D Rotating Globe */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+          {/* Left Content */}
+          <div className="lg:col-span-6 text-center lg:text-left">
+            <h1 className="hero-element font-black tracking-tight leading-[1.12] text-slate-900 mb-4 uppercase min-h-[120px] sm:min-h-[150px] flex flex-col justify-center">
+              <div key={currentIndex} className="hero-rotating-text">
+                <span className="block text-slate-900 text-2xl sm:text-4xl lg:text-5xl">{current.title}</span>
+                <span className="text-[#990000] italic font-black block mt-1 text-3xl sm:text-5xl lg:text-6xl">{current.highlight}</span>
+              </div>
+            </h1>
+
+            <p className="hero-element text-sm sm:text-lg text-slate-700 max-w-xl mx-auto lg:mx-0 font-medium leading-relaxed mb-6">
+              An inspiring place to learn, discover new interests <br className="hidden sm:inline" />
+              and build the confidence to shape tomorrow.
+            </p>
+
+            <div className="hero-element flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+              <button
+                onClick={onExplore}
+                className="w-full sm:w-auto flex items-center justify-center gap-2 bg-[#990000] text-white font-bold px-7 py-3.5 rounded-full shadow-lg shadow-[#990000]/25 text-sm transition-transform active:scale-95"
+              >
+                <span>Explore Grandeaur</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </button>
+
+              <button
+                onClick={onContact}
+                className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-slate-900 font-bold px-7 py-3.5 rounded-full border border-slate-300 shadow-sm text-sm transition-transform active:scale-95"
+              >
+                <span>Contact Us</span>
+              </button>
+            </div>
           </div>
-        </h1>
 
-        {/* Description */}
-        <p className="hero-element text-sm sm:text-lg text-slate-700 max-w-xl mx-auto font-medium leading-relaxed mb-6">
-          An inspiring place to learn, discover new interests <br className="hidden sm:inline" />
-          and build the confidence to shape tomorrow.
-        </p>
+          {/* Right 3D Rotating Photo Globe */}
+          <div className="lg:col-span-6 flex items-center justify-center relative">
+            <div className="absolute w-72 h-72 bg-[#990000]/10 rounded-full blur-3xl pointer-events-none -z-10" />
+            <PhotoGlobeView />
+          </div>
 
-        {/* Buttons */}
-        <div className="hero-element flex flex-col sm:flex-row items-center justify-center gap-3">
-          <button
-            onClick={onExplore}
-            className="w-full sm:w-auto flex items-center justify-center gap-2 bg-[#990000] text-white font-bold px-7 py-3.5 rounded-full shadow-lg shadow-[#990000]/25 text-sm"
-          >
-            <span>Explore Grandeaur</span>
-            <ArrowUpRight className="w-4 h-4" />
-          </button>
-
-          <button
-            onClick={onContact}
-            className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white text-slate-900 font-bold px-7 py-3.5 rounded-full border border-slate-300 shadow-sm text-sm"
-          >
-            <span>Contact Us</span>
-          </button>
         </div>
 
       </div>
 
       {/* Bottom Gallery */}
-      <HeroGallery />
+      <div className="mt-8">
+        <HeroGallery />
+      </div>
 
       <style>{`
         @keyframes slowFadeInSlide {
@@ -130,3 +121,4 @@ export function Hero({ onExplore, onContact }) {
     </section>
   );
 }
+
