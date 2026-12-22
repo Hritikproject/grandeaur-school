@@ -5,20 +5,20 @@ import { gsap } from "gsap";
 
 const headings = [
   {
-    title: "WHERE LITTLE DREAMS BECOME",
-    highlight: "BIG POSSIBILITIES",
+    title: "NURTURING CURIOSITY &",
+    highlight: "INSPIRING EXCELLENCE",
   },
   {
-    title: "EMPOWERING MINDS TO",
-    highlight: "SHAPE TOMORROW",
+    title: "BUILDING LEADERS OF",
+    highlight: "TOMORROW, TODAY",
   },
   {
-    title: "BUILDING CHARACTER FOR",
+    title: "WHERE CHARACTER MEETS",
+    highlight: "ACADEMIC BRILLIANCE",
+  },
+  {
+    title: "EMPOWERING MINDS FOR",
     highlight: "LIFETIME SUCCESS",
-  },
-  {
-    title: "DISCOVER PASSIONS &",
-    highlight: "ACHIEVE EXCELLENCE",
   },
 ];
 
