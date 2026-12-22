@@ -57,7 +57,7 @@ export function About() {
         </div>
 
         {/* Highlights Bar */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20 bg-white/80 backdrop-blur-md p-8 rounded-3xl border border-[#d4b65d]/40 shadow-xl shadow-slate-900/5">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20 bg-white/80 backdrop-blur-md p-8 rounded-3xl border border-slate-200/80 shadow-xl shadow-slate-900/5">
           {highlights.map((item, idx) => (
             <div key={idx} className="text-center">
               <div className="text-3xl sm:text-4xl font-extrabold text-[#990000] font-serif mb-1">{item.number}</div>
@@ -81,7 +81,7 @@ export function About() {
                 </span>
               </div>
             </div>
-            <div className="absolute -bottom-6 -right-6 bg-[#06432f] text-white p-6 rounded-2xl shadow-2xl hidden sm:block max-w-xs border border-[#d4b65d]/30">
+            <div className="absolute -bottom-6 -right-6 bg-[#06432f] text-white p-6 rounded-2xl shadow-2xl hidden sm:block max-w-xs border border-slate-200/20">
               <p className="text-xs text-[#dfbd56] font-extrabold uppercase tracking-widest mb-1">Our Philosophy</p>
               <p className="text-sm italic text-slate-200">
                 "We don't just teach subjects; we ignite curiosity, foster resilience, and shape compassionate leaders."
@@ -133,7 +133,7 @@ export function About() {
             return (
               <div
                 key={i}
-                className="bg-white p-8 rounded-3xl border border-[#d4b65d]/40 shadow-lg shadow-slate-900/5"
+                className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-lg shadow-slate-900/5"
               >
                 <div className="w-14 h-14 rounded-2xl bg-[#fbece7] text-[#990000] flex items-center justify-center mb-6 shadow-sm">
                   <Icon className="w-7 h-7" />

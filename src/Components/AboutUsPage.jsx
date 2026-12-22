@@ -275,7 +275,7 @@ export function AboutUsPage({ onNavigate }) {
               return (
                 <div
                   key={i}
-                  className="bg-white p-8 rounded-3xl border border-[#d4b65d]/40 shadow-lg shadow-slate-900/5"
+                  className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-lg shadow-slate-900/5"
                 >
                   <div className="w-14 h-14 rounded-2xl bg-[#fbece7] text-[#990000] flex items-center justify-center mb-6 shadow-sm">
                     <Icon className="w-7 h-7" />
@@ -289,7 +289,7 @@ export function AboutUsPage({ onNavigate }) {
         </div>
 
         {/* Milestones / History Timeline */}
-        <div className="bg-white p-10 sm:p-14 rounded-3xl border border-[#d4b65d]/40 shadow-xl mb-16">
+        <div className="bg-white p-10 sm:p-14 rounded-3xl border border-slate-200/80 shadow-xl mb-16">
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
             <h3 className="text-3xl font-extrabold font-serif text-[#06432f]">Our Journey Through Time</h3>
             <p className="text-slate-600 text-sm font-medium">Key milestones in our 25-year history of educational distinction.</p>
@@ -524,7 +524,6 @@ export function AboutUsPage({ onNavigate }) {
           width: 100%;
           height: 540px;
           border-radius: 30px;
-          border: 3px solid #E8B64D;
           overflow: hidden;
           box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
           background: #EAE3D2;

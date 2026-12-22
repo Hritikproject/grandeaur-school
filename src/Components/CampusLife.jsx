@@ -223,7 +223,7 @@ export default function CampusFacilities() {
           position: relative;
           overflow: hidden;
           border-radius: 22px;
-          border: 1.5px solid #d4b65d;
+          border: none;
           background: #e9e4d9;
           isolation: isolate;
           box-shadow: 0 8px 25px rgba(31, 49, 35, 0.07);
